@@ -74,7 +74,6 @@ $(function() {
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
-<a href="#pub-attribs">Data Fields</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a>  </div>
   <div class="headertitle"><div class="title">Configuration Class Reference</div></div>
 </div><!--header-->
@@ -87,16 +86,19 @@ $(function() {
 <div class="dynheader">
 Collaboration diagram for Configuration:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="classConfiguration__coll__graph.svg" width="180" height="212"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
+<div class="center"><iframe scrolling="no" frameborder="0" src="classConfiguration__coll__graph.svg" width="211" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Data Structures</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structConfiguration_1_1CharsExist.html">CharsExist</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration_1_1FileToSave.html">FileToSave</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the information about a file we need to write during the save process.  <a href="classConfiguration_1_1FileToSave.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structConfiguration_1_1PerformanceStats.html">PerformanceStats</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structConfiguration_1_1ScalarSetting.html">ScalarSetting</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">One mechanically persisted scalar setting: its config key and the member variable it is stored in.  <a href="structConfiguration_1_1ScalarSetting.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration_1_1TextsnippetToDraw.html">TextsnippetToDraw</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Stores the information about a file we need to write during the save process.  <a href="classConfiguration_1_1TextsnippetToDraw.html#details">More...</a><br /></td></tr>
@@ -144,15 +146,20 @@ Public Types</h2></td></tr>
 , <b>display_1dASCII</b>
  }</td></tr>
 <tr class="separator:a82900900d94b32f307c183f08d4515b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bb69c733d19083e4fbc552bfa26f297"><td class="memItemLeft" align="right" valign="top"><a id="a2bb69c733d19083e4fbc552bfa26f297" name="a2bb69c733d19083e4fbc552bfa26f297"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><b>LayoutStrategy</b> { <b>layout2DWheneverPossible</b> = 0
+, <b>layout2DIfFits</b> = 1
+, <b>layoutPrefer1D</b> = 2
+ }</td></tr>
+<tr class="separator:a2bb69c733d19083e4fbc552bfa26f297"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c3c003a32828fe343fb6e3b616a4657"><td class="memItemLeft" align="right" valign="top"><a id="a0c3c003a32828fe343fb6e3b616a4657" name="a0c3c003a32828fe343fb6e3b616a4657"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a0c3c003a32828fe343fb6e3b616a4657">Appearance</a> { <b>light</b>
+, <b>dark</b>
+, <b>followSystem</b>
+ }</td></tr>
+<tr class="memdesc:a0c3c003a32828fe343fb6e3b616a4657"><td class="mdescLeft">&#160;</td><td class="mdescRight">How <a class="el" href="classwxMaxima.html">wxMaxima</a> chooses between the light and the dark style set. <br /></td></tr>
+<tr class="separator:a0c3c003a32828fe343fb6e3b616a4657"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a03fec16ce6139610142240ce478b8315"><td class="memItemLeft" align="right" valign="top"><a id="a03fec16ce6139610142240ce478b8315" name="a03fec16ce6139610142240ce478b8315"></a>
 typedef std::unordered_map&lt; wxString, bool, wxStringHash &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>StringBoolHash</b></td></tr>
 <tr class="separator:a03fec16ce6139610142240ce478b8315"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3a73cee7f139a5f8cf2fee0afc1fb9bd"><td class="memItemLeft" align="right" valign="top"><a id="a3a73cee7f139a5f8cf2fee0afc1fb9bd" name="a3a73cee7f139a5f8cf2fee0afc1fb9bd"></a>
-typedef std::unordered_map&lt; wxString, wxString, wxStringHash &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>RenderablecharsHash</b></td></tr>
-<tr class="separator:a3a73cee7f139a5f8cf2fee0afc1fb9bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a730b24755a7c5eb24da283c8e1f1865e"><td class="memItemLeft" align="right" valign="top"><a id="a730b24755a7c5eb24da283c8e1f1865e" name="a730b24755a7c5eb24da283c8e1f1865e"></a>
-typedef std::unordered_map&lt; wxString, int, wxStringHash &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>StringHash</b></td></tr>
-<tr class="separator:a730b24755a7c5eb24da283c8e1f1865e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b4ceb3aa001a545b5c9efbbabf2f9ac"><td class="memItemLeft" align="right" valign="top"><a id="a4b4ceb3aa001a545b5c9efbbabf2f9ac" name="a4b4ceb3aa001a545b5c9efbbabf2f9ac"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>EscCodeContainer</b> = std::unordered_map&lt; wxString, wxString, wxStringHash &gt;</td></tr>
 <tr class="separator:a4b4ceb3aa001a545b5c9efbbabf2f9ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -162,13 +169,25 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>EscCodeIterator</b> 
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ae4d6699f5f7ce4330b1e6806b05d286b"><td class="memItemLeft" align="right" valign="top"><a id="ae4d6699f5f7ce4330b1e6806b05d286b" name="ae4d6699f5f7ce4330b1e6806b05d286b"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsOperator</b> (wxString name)</td></tr>
-<tr class="memdesc:ae4d6699f5f7ce4330b1e6806b05d286b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Coincides name with a operator known to maxima? <br /></td></tr>
-<tr class="separator:ae4d6699f5f7ce4330b1e6806b05d286b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0c8b1318e5e74da5d687f05beec6958"><td class="memItemLeft" align="right" valign="top"><a id="af0c8b1318e5e74da5d687f05beec6958" name="af0c8b1318e5e74da5d687f05beec6958"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsOperator</b> (wxString name) const</td></tr>
+<tr class="memdesc:af0c8b1318e5e74da5d687f05beec6958"><td class="mdescLeft">&#160;</td><td class="mdescRight">Coincides name with a operator known to maxima? <br /></td></tr>
+<tr class="separator:af0c8b1318e5e74da5d687f05beec6958"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6f16b08d936194321dfe5e27b8f5f32"><td class="memItemLeft" align="right" valign="top"><a id="aa6f16b08d936194321dfe5e27b8f5f32" name="aa6f16b08d936194321dfe5e27b8f5f32"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AddMaximaOperator</b> (const wxString &amp;name)</td></tr>
+<tr class="memdesc:aa6f16b08d936194321dfe5e27b8f5f32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register name as an operator known to maxima. <br /></td></tr>
+<tr class="separator:aa6f16b08d936194321dfe5e27b8f5f32"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2cbef299ff61c320d74f25fd59df2510"><td class="memItemLeft" align="right" valign="top"><a id="a2cbef299ff61c320d74f25fd59df2510" name="a2cbef299ff61c320d74f25fd59df2510"></a>
 const wxEnvVariableHashMap &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>MaximaEnvVars</b> () const</td></tr>
 <tr class="separator:a2cbef299ff61c320d74f25fd59df2510"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4f34f58710dc56742667c9ef39326bb2"><td class="memItemLeft" align="right" valign="top"><a id="a4f34f58710dc56742667c9ef39326bb2" name="a4f34f58710dc56742667c9ef39326bb2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearMaximaEnvVars</b> ()</td></tr>
+<tr class="memdesc:a4f34f58710dc56742667c9ef39326bb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Forget all custom environment variables for the maxima process. <br /></td></tr>
+<tr class="separator:a4f34f58710dc56742667c9ef39326bb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addef313b5b2ae2c2fe275aa1f6ee6248"><td class="memItemLeft" align="right" valign="top"><a id="addef313b5b2ae2c2fe275aa1f6ee6248" name="addef313b5b2ae2c2fe275aa1f6ee6248"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaximaEnvVar</b> (const wxString &amp;name, const wxString &amp;value)</td></tr>
+<tr class="memdesc:addef313b5b2ae2c2fe275aa1f6ee6248"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a custom environment variable for the maxima process. <br /></td></tr>
+<tr class="separator:addef313b5b2ae2c2fe275aa1f6ee6248"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a54b9807f7e5401045540dbcee7fc95f6"><td class="memItemLeft" align="right" valign="top"><a id="a54b9807f7e5401045540dbcee7fc95f6" name="a54b9807f7e5401045540dbcee7fc95f6"></a>
 mathDisplayMode&#160;</td><td class="memItemRight" valign="bottom"><b>DisplayMode</b> () const</td></tr>
 <tr class="memdesc:a54b9807f7e5401045540dbcee7fc95f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Does maxima output 1<a class="el" href="classD.html">D</a>, 2<a class="el" href="classD.html">D</a> or 2<a class="el" href="classD.html">D</a> ASCII equations? <br /></td></tr>
@@ -192,6 +211,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ReadConfig</b> ()</td
 <tr class="memitem:ab2cf918eb80018bccec4dd8ff00b8bdc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ab2cf918eb80018bccec4dd8ff00b8bdc">Configuration</a> (wxDC *dc={}, <a class="el" href="classConfiguration.html#ac7d8b1beccdf8f887368251c3e6d0d71">InitOpt</a> options=none)</td></tr>
 <tr class="memdesc:ab2cf918eb80018bccec4dd8ff00b8bdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The constructor.  <br /></td></tr>
 <tr class="separator:ab2cf918eb80018bccec4dd8ff00b8bdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98f47986d60090ae9ee5fe663545f43d"><td class="memItemLeft" align="right" valign="top"><a id="a98f47986d60090ae9ee5fe663545f43d" name="a98f47986d60090ae9ee5fe663545f43d"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>Configuration</b> (const <a class="el" href="classConfiguration.html">Configuration</a> &amp;o)</td></tr>
+<tr class="separator:a98f47986d60090ae9ee5fe663545f43d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad67d1d85a3e09ea96baf5f7dee4c9b82"><td class="memItemLeft" align="right" valign="top"><a id="ad67d1d85a3e09ea96baf5f7dee4c9b82" name="ad67d1d85a3e09ea96baf5f7dee4c9b82"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ResetAllToDefaults</b> ()</td></tr>
 <tr class="memdesc:ad67d1d85a3e09ea96baf5f7dee4c9b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset the whole configuration to its default values. <br /></td></tr>
@@ -238,6 +260,13 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>HideBrackets</b> () c
 void&#160;</td><td class="memItemRight" valign="bottom"><b>HideBrackets</b> (bool hide)</td></tr>
 <tr class="memdesc:ac05473e9ab3c972d4587415e9d5611a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define if we want to hide brackets that are not under the pointer. <br /></td></tr>
 <tr class="separator:ac05473e9ab3c972d4587415e9d5611a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab47f0eff43b0d7e3f812f2f2413723ac"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ab47f0eff43b0d7e3f812f2f2413723ac">OverlayScrollbars</a> () const</td></tr>
+<tr class="memdesc:ab47f0eff43b0d7e3f812f2f2413723ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use GTK's overlay scrollbars on the worksheet?  <br /></td></tr>
+<tr class="separator:ab47f0eff43b0d7e3f812f2f2413723ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accf3101066b9662eb6e2de4c1b44f9d1"><td class="memItemLeft" align="right" valign="top"><a id="accf3101066b9662eb6e2de4c1b44f9d1" name="accf3101066b9662eb6e2de4c1b44f9d1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OverlayScrollbars</b> (bool overlay)</td></tr>
+<tr class="memdesc:accf3101066b9662eb6e2de4c1b44f9d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define if the worksheet should use GTK's overlay scrollbars. <br /></td></tr>
+<tr class="separator:accf3101066b9662eb6e2de4c1b44f9d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7aa083f8a96209a61f7816980ed36e25"><td class="memItemLeft" align="right" valign="top"><a id="a7aa083f8a96209a61f7816980ed36e25" name="a7aa083f8a96209a61f7816980ed36e25"></a>
 double&#160;</td><td class="memItemRight" valign="bottom"><b>PrintScale</b> () const</td></tr>
 <tr class="memdesc:a7aa083f8a96209a61f7816980ed36e25"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hide brackets that are not under the pointer? <br /></td></tr>
@@ -277,9 +306,9 @@ double&#160;</td><td class="memItemRight" valign="bottom"><b>PrintMargin_Right</
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetZoomFactor_temporarily</b> (double newzoom)</td></tr>
 <tr class="memdesc:a24391a95574b748186966af9ce3092b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the zoom factor without storing the new value in the config file/registry. <br /></td></tr>
 <tr class="separator:a24391a95574b748186966af9ce3092b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaeb8c0c2befdd370b44e0aaa89db4efc"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#aaeb8c0c2befdd370b44e0aaa89db4efc">Scale_Px</a> (double px) const</td></tr>
-<tr class="memdesc:aaeb8c0c2befdd370b44e0aaa89db4efc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scales a distance [in pixels] according to the zoom factor.  <br /></td></tr>
-<tr class="separator:aaeb8c0c2befdd370b44e0aaa89db4efc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac44fbe13eb2416c851ed93e41095aed5"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ac44fbe13eb2416c851ed93e41095aed5">Scale_Px</a> (double px) const</td></tr>
+<tr class="memdesc:ac44fbe13eb2416c851ed93e41095aed5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scales a distance [in pixels] according to the zoom factor.  <br /></td></tr>
+<tr class="separator:ac44fbe13eb2416c851ed93e41095aed5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adddc9d46c947525d199abe4400defdfe"><td class="memItemLeft" align="right" valign="top"><a id="adddc9d46c947525d199abe4400defdfe" name="adddc9d46c947525d199abe4400defdfe"></a>
 <a class="el" href="classAFontSize.html">AFontSize</a>&#160;</td><td class="memItemRight" valign="bottom"><b>Scale_Px</b> (<a class="el" href="classAFontSize.html">AFontSize</a> size) const</td></tr>
 <tr class="separator:adddc9d46c947525d199abe4400defdfe"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -354,6 +383,27 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>IncrementalSearch</b>
 <tr class="memitem:ab6fe44fced50a5bd76b00aa7490d720c"><td class="memItemLeft" align="right" valign="top"><a id="ab6fe44fced50a5bd76b00aa7490d720c" name="ab6fe44fced50a5bd76b00aa7490d720c"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>IncrementalSearch</b> (bool incrementalSearch)</td></tr>
 <tr class="separator:ab6fe44fced50a5bd76b00aa7490d720c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1f4e94b129f6cbe472aa0afe75c19ff"><td class="memItemLeft" align="right" valign="top"><a id="ab1f4e94b129f6cbe472aa0afe75c19ff" name="ab1f4e94b129f6cbe472aa0afe75c19ff"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>MaxLayoutTime</b> () const</td></tr>
+<tr class="separator:ab1f4e94b129f6cbe472aa0afe75c19ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8e248ed27caaee3cf1e1146a3d061fe"><td class="memItemLeft" align="right" valign="top"><a id="aa8e248ed27caaee3cf1e1146a3d061fe" name="aa8e248ed27caaee3cf1e1146a3d061fe"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>MaxLayoutTime</b> (int time)</td></tr>
+<tr class="separator:aa8e248ed27caaee3cf1e1146a3d061fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab08aaec45831b8d2a0f86379188bc341"><td class="memItemLeft" align="right" valign="top"><a id="ab08aaec45831b8d2a0f86379188bc341" name="ab08aaec45831b8d2a0f86379188bc341"></a>
+LayoutStrategy&#160;</td><td class="memItemRight" valign="bottom"><b>GetLayoutStrategy</b> () const</td></tr>
+<tr class="separator:ab08aaec45831b8d2a0f86379188bc341"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a883ae3bac0e86756c1b7001b9888ba76"><td class="memItemLeft" align="right" valign="top"><a id="a883ae3bac0e86756c1b7001b9888ba76" name="a883ae3bac0e86756c1b7001b9888ba76"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLayoutStrategy</b> (LayoutStrategy s)</td></tr>
+<tr class="separator:a883ae3bac0e86756c1b7001b9888ba76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f59bf8e65be3aca486eae707b0a3b64"><td class="memItemLeft" align="right" valign="top"><a id="a6f59bf8e65be3aca486eae707b0a3b64" name="a6f59bf8e65be3aca486eae707b0a3b64"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetLayoutDeadline</b> (int seconds)</td></tr>
+<tr class="separator:a6f59bf8e65be3aca486eae707b0a3b64"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a984a75ab82560c6392363ae49ec5e384"><td class="memItemLeft" align="right" valign="top"><a id="a984a75ab82560c6392363ae49ec5e384" name="a984a75ab82560c6392363ae49ec5e384"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearLayoutCancelled</b> ()</td></tr>
+<tr class="separator:a984a75ab82560c6392363ae49ec5e384"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa442015cf8b4e802321de73aa8633f9b"><td class="memItemLeft" align="right" valign="top"><a id="aa442015cf8b4e802321de73aa8633f9b" name="aa442015cf8b4e802321de73aa8633f9b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsLayoutCancelled</b> () const</td></tr>
+<tr class="separator:aa442015cf8b4e802321de73aa8633f9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c1e5f6af5c57992c025514ba8046c0e"><td class="memItemLeft" align="right" valign="top"><a id="a2c1e5f6af5c57992c025514ba8046c0e" name="a2c1e5f6af5c57992c025514ba8046c0e"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>FontChanged</b> ()</td></tr>
 <tr class="memdesc:a2c1e5f6af5c57992c025514ba8046c0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">To be called if a font has changed. <br /></td></tr>
@@ -408,6 +458,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SaveImgFileName</b> (
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetAutoWrap</b> () const</td></tr>
 <tr class="memdesc:a2944390c8108ebbc64f8d878a8ccbbe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do we want to have automatic line breaks for text cells? <br /></td></tr>
 <tr class="separator:a2944390c8108ebbc64f8d878a8ccbbe4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9c3b5401863816379c1b9e51b949ddb"><td class="memItemLeft" align="right" valign="top"><a id="aa9c3b5401863816379c1b9e51b949ddb" name="aa9c3b5401863816379c1b9e51b949ddb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetAutoWrapCode</b> () const</td></tr>
+<tr class="memdesc:aa9c3b5401863816379c1b9e51b949ddb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do we want to have automatic line breaks for code cells? <br /></td></tr>
+<tr class="separator:aa9c3b5401863816379c1b9e51b949ddb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a25f8652d4b5b8b36d07230cac80ab2ab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a25f8652d4b5b8b36d07230cac80ab2ab">SetAutoWrap</a> (long autoWrap)</td></tr>
 <tr class="memdesc:a25f8652d4b5b8b36d07230cac80ab2ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the auto wrap mode.  <br /></td></tr>
 <tr class="separator:a25f8652d4b5b8b36d07230cac80ab2ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -486,9 +540,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowCodeCells</b> (bo
 wxColour&#160;</td><td class="memItemRight" valign="bottom"><b>GetColor</b> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> style)</td></tr>
 <tr class="memdesc:ab49ae1da5169571137816ff38f0b7edc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Gets the color for a text style. <br /></td></tr>
 <tr class="separator:ab49ae1da5169571137816ff38f0b7edc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a059f2a73e613927c2367559c2d0f3d93"><td class="memItemLeft" align="right" valign="top">wxColor&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a059f2a73e613927c2367559c2d0f3d93">MakeColorDifferFromBackground</a> (wxColor color)</td></tr>
-<tr class="memdesc:a059f2a73e613927c2367559c2d0f3d93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Make this color differ from the background by a noticeable amount.  <br /></td></tr>
-<tr class="separator:a059f2a73e613927c2367559c2d0f3d93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a58ca472b71126f55ff0dfc3450ac877e"><td class="memItemLeft" align="right" valign="top"><a id="a58ca472b71126f55ff0dfc3450ac877e" name="a58ca472b71126f55ff0dfc3450ac877e"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>UsePngCairo</b> () const</td></tr>
 <tr class="separator:a58ca472b71126f55ff0dfc3450ac877e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -558,9 +609,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyIfIdle</b> (boo
 <tr class="memitem:aaeddd19b16775efe58f1f5ce22009d43"><td class="memItemLeft" align="right" valign="top"><a id="aaeddd19b16775efe58f1f5ce22009d43" name="aaeddd19b16775efe58f1f5ce22009d43"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDisplayedDigits</b> (long displayedDigits)</td></tr>
 <tr class="separator:aaeddd19b16775efe58f1f5ce22009d43"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe114e0ed18b66433e2a69b7e57c2035"><td class="memItemLeft" align="right" valign="top"><a id="afe114e0ed18b66433e2a69b7e57c2035" name="afe114e0ed18b66433e2a69b7e57c2035"></a>
-<a class="el" href="classConfiguration_1_1FileToSave.html">FileToSave</a>&#160;</td><td class="memItemRight" valign="bottom"><b>PopFileToSave</b> ()</td></tr>
-<tr class="separator:afe114e0ed18b66433e2a69b7e57c2035"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a02d94957ff5eaa7b82b3de0347aef9e3"><td class="memItemLeft" align="right" valign="top"><a id="a02d94957ff5eaa7b82b3de0347aef9e3" name="a02d94957ff5eaa7b82b3de0347aef9e3"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>PushFileToSave</b> (const wxString &amp;filename, const wxMemoryBuffer &amp;data)</td></tr>
 <tr class="separator:a02d94957ff5eaa7b82b3de0347aef9e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -626,18 +674,21 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInputLabels</b> (
 <tr class="memitem:af8ea92f0a00f389644e5f72fb4e92923"><td class="memItemLeft" align="right" valign="top"><a id="af8ea92f0a00f389644e5f72fb4e92923" name="af8ea92f0a00f389644e5f72fb4e92923"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ShowInputLabels</b> (bool show)</td></tr>
 <tr class="separator:af8ea92f0a00f389644e5f72fb4e92923"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abdbad3df886e380b26e24fd41e611b53"><td class="memItemLeft" align="right" valign="top"><a id="abdbad3df886e380b26e24fd41e611b53" name="abdbad3df886e380b26e24fd41e611b53"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>InvertBackground</b> () const</td></tr>
-<tr class="separator:abdbad3df886e380b26e24fd41e611b53"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a92202f3f9414849e3ba6cc0b9d676149"><td class="memItemLeft" align="right" valign="top"><a id="a92202f3f9414849e3ba6cc0b9d676149" name="a92202f3f9414849e3ba6cc0b9d676149"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>InvertBackground</b> (bool invert)</td></tr>
-<tr class="separator:a92202f3f9414849e3ba6cc0b9d676149"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab03022772cc6495cd0bc8e4d310c8419"><td class="memItemLeft" align="right" valign="top"><a id="ab03022772cc6495cd0bc8e4d310c8419" name="ab03022772cc6495cd0bc8e4d310c8419"></a>
-long&#160;</td><td class="memItemRight" valign="bottom"><b>UndoLimit</b> ()</td></tr>
-<tr class="separator:ab03022772cc6495cd0bc8e4d310c8419"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a465d87d4ec52bb63eb304ac482891f95"><td class="memItemLeft" align="right" valign="top"><a id="a465d87d4ec52bb63eb304ac482891f95" name="a465d87d4ec52bb63eb304ac482891f95"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>UndoLimit</b> (long limit)</td></tr>
-<tr class="separator:a465d87d4ec52bb63eb304ac482891f95"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa64d2034bc5a37e2db7355bffd00975d"><td class="memItemLeft" align="right" valign="top"><a id="aa64d2034bc5a37e2db7355bffd00975d" name="aa64d2034bc5a37e2db7355bffd00975d"></a>
+<a class="el" href="classConfiguration.html#a0c3c003a32828fe343fb6e3b616a4657">Appearance</a>&#160;</td><td class="memItemRight" valign="bottom"><b>GetAppearance</b> () const</td></tr>
+<tr class="separator:aa64d2034bc5a37e2db7355bffd00975d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a4d75690bfbfdf88e970adc7ef29d0b"><td class="memItemLeft" align="right" valign="top"><a id="a8a4d75690bfbfdf88e970adc7ef29d0b" name="a8a4d75690bfbfdf88e970adc7ef29d0b"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetAppearance</b> (<a class="el" href="classConfiguration.html#a0c3c003a32828fe343fb6e3b616a4657">Appearance</a> a)</td></tr>
+<tr class="memdesc:a8a4d75690bfbfdf88e970adc7ef29d0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Choose the appearance and update which style set is active. <br /></td></tr>
+<tr class="separator:a8a4d75690bfbfdf88e970adc7ef29d0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8fb3aef43603efa80ad90461cf77e445"><td class="memItemLeft" align="right" valign="top"><a id="a8fb3aef43603efa80ad90461cf77e445" name="a8fb3aef43603efa80ad90461cf77e445"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateBackgroundBrush</b> ()</td></tr>
+<tr class="memdesc:a8fb3aef43603efa80ad90461cf77e445"><td class="mdescLeft">&#160;</td><td class="mdescRight">Refresh the cached document-background brush from the active style set. <br /></td></tr>
+<tr class="separator:a8fb3aef43603efa80ad90461cf77e445"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5159a693ed3f4400443a33ffc482f59d"><td class="memItemLeft" align="right" valign="top"><a id="a5159a693ed3f4400443a33ffc482f59d" name="a5159a693ed3f4400443a33ffc482f59d"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>UseDarkMode</b> () const</td></tr>
+<tr class="memdesc:a5159a693ed3f4400443a33ffc482f59d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the dark style set is currently active. <br /></td></tr>
+<tr class="separator:a5159a693ed3f4400443a33ffc482f59d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa85610428d30d093571398bf7cde017d"><td class="memItemLeft" align="right" valign="top"><a id="aa85610428d30d093571398bf7cde017d" name="aa85610428d30d093571398bf7cde017d"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>RecentItems</b> ()</td></tr>
 <tr class="separator:aa85610428d30d093571398bf7cde017d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -835,14 +886,42 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>UseUnicodeMaths</b> (
 <tr class="memitem:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classStyle.html">Style</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a52eae5b3d909fc63a406c1a6c3c9a59b">GetWritableStyle</a> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> textStyle)</td></tr>
 <tr class="memdesc:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the text <a class="el" href="classStyle.html" title="Text Style Definition.">Style</a> for a given text style identifier.  <br /></td></tr>
 <tr class="separator:a52eae5b3d909fc63a406c1a6c3c9a59b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3c3fbc2fbb19d025c061f01d4c4c95ac"><td class="memItemLeft" align="right" valign="top"><a id="a3c3fbc2fbb19d025c061f01d4c4c95ac" name="a3c3fbc2fbb19d025c061f01d4c4c95ac"></a>
-wxWindow *&#160;</td><td class="memItemRight" valign="bottom"><b>GetWorkSheet</b> () const</td></tr>
-<tr class="memdesc:a3c3fbc2fbb19d025c061f01d4c4c95ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the worksheet this configuration storage is valid for. <br /></td></tr>
-<tr class="separator:a3c3fbc2fbb19d025c061f01d4c4c95ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9a6ee5921186982656d79f99c5a01ad2"><td class="memItemLeft" align="right" valign="top"><a id="a9a6ee5921186982656d79f99c5a01ad2" name="a9a6ee5921186982656d79f99c5a01ad2"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWorkSheet</b> (wxWindow *workSheet)</td></tr>
-<tr class="memdesc:a9a6ee5921186982656d79f99c5a01ad2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the worksheet this configuration storage is valid for. <br /></td></tr>
-<tr class="separator:a9a6ee5921186982656d79f99c5a01ad2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f9787eb41e024c2cdd7970ae1e3f2d9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classwxScrolled.html">wxScrolledCanvas</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a9f9787eb41e024c2cdd7970ae1e3f2d9">GetWorkSheet</a> () const</td></tr>
+<tr class="memdesc:a9f9787eb41e024c2cdd7970ae1e3f2d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the worksheet canvas this configuration storage is valid for.  <br /></td></tr>
+<tr class="separator:a9f9787eb41e024c2cdd7970ae1e3f2d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af04e6c20ad07553adda1992e490aa749"><td class="memItemLeft" align="right" valign="top"><a id="af04e6c20ad07553adda1992e490aa749" name="af04e6c20ad07553adda1992e490aa749"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetWorkSheet</b> (<a class="el" href="classwxScrolled.html">wxScrolledCanvas</a> *workSheet)</td></tr>
+<tr class="memdesc:af04e6c20ad07553adda1992e490aa749"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the worksheet canvas this configuration storage is valid for. <br /></td></tr>
+<tr class="separator:af04e6c20ad07553adda1992e490aa749"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5073fe626faad977cb95887f34da8bbd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDocumentCellPointers.html">DocumentCellPointers</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a5073fe626faad977cb95887f34da8bbd">GetDocumentCellPointers</a> () const</td></tr>
+<tr class="memdesc:a5073fe626faad977cb95887f34da8bbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The registry of special cells (selection, active cell, errors, ...) of this document.  <br /></td></tr>
+<tr class="separator:a5073fe626faad977cb95887f34da8bbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae71c9e652ee0d4b788900b0159737267"><td class="memItemLeft" align="right" valign="top"><a id="ae71c9e652ee0d4b788900b0159737267" name="ae71c9e652ee0d4b788900b0159737267"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetDocumentCellPointers</b> (<a class="el" href="classDocumentCellPointers.html">DocumentCellPointers</a> *p)</td></tr>
+<tr class="memdesc:ae71c9e652ee0d4b788900b0159737267"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register the document-model half of the cell-pointer registry. <br /></td></tr>
+<tr class="separator:ae71c9e652ee0d4b788900b0159737267"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac37e02e0e1bfb01fee781db6b84441c9"><td class="memItemLeft" align="right" valign="top"><a id="ac37e02e0e1bfb01fee781db6b84441c9" name="ac37e02e0e1bfb01fee781db6b84441c9"></a>
+<a class="el" href="classViewCellPointers.html">ViewCellPointers</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>GetViewCellPointers</b> () const</td></tr>
+<tr class="memdesc:ac37e02e0e1bfb01fee781db6b84441c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transient view-state half of the cell-pointer registry (null if none). <br /></td></tr>
+<tr class="separator:ac37e02e0e1bfb01fee781db6b84441c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a135dddfd5306ae55acf50702f373703c"><td class="memItemLeft" align="right" valign="top"><a id="a135dddfd5306ae55acf50702f373703c" name="a135dddfd5306ae55acf50702f373703c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetViewCellPointers</b> (<a class="el" href="classViewCellPointers.html">ViewCellPointers</a> *p)</td></tr>
+<tr class="memdesc:a135dddfd5306ae55acf50702f373703c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register the transient view-state half of the cell-pointer registry. <br /></td></tr>
+<tr class="separator:a135dddfd5306ae55acf50702f373703c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4b0a3094f44b6d504d24aa0e26ac2fd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#af4b0a3094f44b6d504d24aa0e26ac2fd">RequestRecalculate</a> (<a class="el" href="classGroupCell.html">GroupCell</a> *group) const</td></tr>
+<tr class="memdesc:af4b0a3094f44b6d504d24aa0e26ac2fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ask the view (if any) to recalculate the layout starting at the given group cell.  <br /></td></tr>
+<tr class="separator:af4b0a3094f44b6d504d24aa0e26ac2fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac7adce7e949fc75ef2e1c8f9e2e6419f"><td class="memItemLeft" align="right" valign="top"><a id="ac7adce7e949fc75ef2e1c8f9e2e6419f" name="ac7adce7e949fc75ef2e1c8f9e2e6419f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetRecalculateRequestCallback</b> (std::function&lt; void(<a class="el" href="classGroupCell.html">GroupCell</a> *)&gt; callback)</td></tr>
+<tr class="memdesc:ac7adce7e949fc75ef2e1c8f9e2e6419f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the callback <a class="el" href="classConfiguration.html#af4b0a3094f44b6d504d24aa0e26ac2fd" title="Ask the view (if any) to recalculate the layout starting at the given group cell.">RequestRecalculate()</a> notifies the view through. <br /></td></tr>
+<tr class="separator:ac7adce7e949fc75ef2e1c8f9e2e6419f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a381d3cc5d3720043c2be67719901caaf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a381d3cc5d3720043c2be67719901caaf">RequestRecalculateAll</a> () const</td></tr>
+<tr class="memdesc:a381d3cc5d3720043c2be67719901caaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ask the view to schedule a recalculation of the WHOLE worksheet.  <br /></td></tr>
+<tr class="separator:a381d3cc5d3720043c2be67719901caaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8152999fb39ae963167ccd072393cace"><td class="memItemLeft" align="right" valign="top"><a id="a8152999fb39ae963167ccd072393cace" name="a8152999fb39ae963167ccd072393cace"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetRecalculateAllRequestCallback</b> (std::function&lt; void()&gt; callback)</td></tr>
+<tr class="memdesc:a8152999fb39ae963167ccd072393cace"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the callback <a class="el" href="classConfiguration.html#a381d3cc5d3720043c2be67719901caaf" title="Ask the view to schedule a recalculation of the WHOLE worksheet.">RequestRecalculateAll()</a> / <a class="el" href="classConfiguration.html#a030f46a360020a9351b21e77681b7814" title="Force every cell to be recalculated on the next layout pass.">RecalculateForce()</a> notify through. <br /></td></tr>
+<tr class="separator:a8152999fb39ae963167ccd072393cace"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af93df7547990db08cb968122b7109147"><td class="memItemLeft" align="right" valign="top"><a id="af93df7547990db08cb968122b7109147" name="af93df7547990db08cb968122b7109147"></a>
 long&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultPort</b> () const</td></tr>
 <tr class="separator:af93df7547990db08cb968122b7109147"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -874,6 +953,12 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>OfferKnownAnswers</b>
 <tr class="memitem:aaee6d5621e66285bcffe717274753b28"><td class="memItemLeft" align="right" valign="top"><a id="aaee6d5621e66285bcffe717274753b28" name="aaee6d5621e66285bcffe717274753b28"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>OfferKnownAnswers</b> (bool offerKnownAnswers)</td></tr>
 <tr class="separator:aaee6d5621e66285bcffe717274753b28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9ceeb2c99fefd71b78a64f479308916"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ac9ceeb2c99fefd71b78a64f479308916">ScreenReaderAnnouncesMathML</a> () const</td></tr>
+<tr class="memdesc:ac9ceeb2c99fefd71b78a64f479308916"><td class="mdescLeft">&#160;</td><td class="mdescRight">Announce maxima's output to screen readers as MathML?  <br /></td></tr>
+<tr class="separator:ac9ceeb2c99fefd71b78a64f479308916"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18a63d6d22413f60a6b16e8979d5247a"><td class="memItemLeft" align="right" valign="top"><a id="a18a63d6d22413f60a6b16e8979d5247a" name="a18a63d6d22413f60a6b16e8979d5247a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ScreenReaderAnnouncesMathML</b> (bool mathML)</td></tr>
+<tr class="separator:a18a63d6d22413f60a6b16e8979d5247a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af48875fbebf57aec8510050be1c2e452"><td class="memItemLeft" align="right" valign="top"><a id="af48875fbebf57aec8510050be1c2e452" name="af48875fbebf57aec8510050be1c2e452"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>Documentclass</b> () const</td></tr>
 <tr class="separator:af48875fbebf57aec8510050be1c2e452"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -972,12 +1057,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultPlotWidth</b> 
 <tr class="memitem:a8b796ec77e1f2fa7d9f943449a4df546"><td class="memItemLeft" align="right" valign="top"><a id="a8b796ec77e1f2fa7d9f943449a4df546" name="a8b796ec77e1f2fa7d9f943449a4df546"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultPlotWidth</b> () const</td></tr>
 <tr class="separator:a8b796ec77e1f2fa7d9f943449a4df546"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac00ff2737fddea66b8ddaad744bc00ae"><td class="memItemLeft" align="right" valign="top"><a id="ac00ff2737fddea66b8ddaad744bc00ae" name="ac00ff2737fddea66b8ddaad744bc00ae"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultFramerate</b> (int fps)</td></tr>
-<tr class="separator:ac00ff2737fddea66b8ddaad744bc00ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a124e9b2b6304d7b8863004618abb6a7a"><td class="memItemLeft" align="right" valign="top"><a id="a124e9b2b6304d7b8863004618abb6a7a" name="a124e9b2b6304d7b8863004618abb6a7a"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultFramerate</b> () const</td></tr>
-<tr class="separator:a124e9b2b6304d7b8863004618abb6a7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38d7dc13bff4047b98c29b607a36dbba"><td class="memItemLeft" align="right" valign="top"><a id="a38d7dc13bff4047b98c29b607a36dbba" name="a38d7dc13bff4047b98c29b607a36dbba"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultFramerate</b> (double fps)</td></tr>
+<tr class="separator:a38d7dc13bff4047b98c29b607a36dbba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0879040780171530fb4b2c3d23b523cd"><td class="memItemLeft" align="right" valign="top"><a id="a0879040780171530fb4b2c3d23b523cd" name="a0879040780171530fb4b2c3d23b523cd"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>DefaultFramerate</b> () const</td></tr>
+<tr class="separator:a0879040780171530fb4b2c3d23b523cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae98284b0e247f3ec0c8c3e41ead4a51f"><td class="memItemLeft" align="right" valign="top"><a id="ae98284b0e247f3ec0c8c3e41ead4a51f" name="ae98284b0e247f3ec0c8c3e41ead4a51f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>TocDepth</b> (int depth)</td></tr>
 <tr class="separator:ae98284b0e247f3ec0c8c3e41ead4a51f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -996,6 +1081,13 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>UsePartialForDiff</b>
 <tr class="memitem:aa9a2808e464c9637d37b1024006d5f61"><td class="memItemLeft" align="right" valign="top"><a id="aa9a2808e464c9637d37b1024006d5f61" name="aa9a2808e464c9637d37b1024006d5f61"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UsePartialForDiff</b> (bool usePartialForDiff)</td></tr>
 <tr class="separator:aa9a2808e464c9637d37b1024006d5f61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aacf0975759fb9a22373b1611989300a5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#aacf0975759fb9a22373b1611989300a5">RequestAdjustWorksheetSize</a> () const</td></tr>
+<tr class="memdesc:aacf0975759fb9a22373b1611989300a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ask the view (if any) to re-adjust its worksheet (scroll) size.  <br /></td></tr>
+<tr class="separator:aacf0975759fb9a22373b1611989300a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5006b848e1a811173c3f92de8e1d21f"><td class="memItemLeft" align="right" valign="top"><a id="ae5006b848e1a811173c3f92de8e1d21f" name="ae5006b848e1a811173c3f92de8e1d21f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>SetAdjustWorksheetSizeRequestCallback</b> (std::function&lt; void()&gt; callback)</td></tr>
+<tr class="memdesc:ae5006b848e1a811173c3f92de8e1d21f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the callback <a class="el" href="classConfiguration.html#aacf0975759fb9a22373b1611989300a5" title="Ask the view (if any) to re-adjust its worksheet (scroll) size.">RequestAdjustWorksheetSize()</a> notifies the view through. <br /></td></tr>
+<tr class="separator:ae5006b848e1a811173c3f92de8e1d21f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad47f83d888f67fc6e303b5c0f6faa7ca"><td class="memItemLeft" align="right" valign="top"><a id="ad47f83d888f67fc6e303b5c0f6faa7ca" name="ad47f83d888f67fc6e303b5c0f6faa7ca"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>NotifyOfCellRedraw</b> (const <a class="el" href="classCell.html">Cell</a> *cell)</td></tr>
 <tr class="memdesc:ad47f83d888f67fc6e303b5c0f6faa7ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Record that this cell has been drawn to <a class="el" href="classConfiguration.html#a295a632df3661ad823bd4f8b604e6224" title="Report if a cell has been redrawn 2 or more times during a simple Draw() command.">ReportMultipleRedraws()</a> <br /></td></tr>
@@ -1109,12 +1201,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>InitStyles</b> ()</td
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>FontRendersChar</b> (wxUniChar ch, const wxFont &amp;font= *wxNORMAL_FONT)</td></tr>
 <tr class="memdesc:a183cf4ad6d4c8a38f3f1c0b958d8b37e"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if we are confident that the font renders this char. <br /></td></tr>
 <tr class="separator:a183cf4ad6d4c8a38f3f1c0b958d8b37e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a83f1309d98cfa9e61f04e2df54f57b0a"><td class="memItemLeft" align="right" valign="top"><a id="a83f1309d98cfa9e61f04e2df54f57b0a" name="a83f1309d98cfa9e61f04e2df54f57b0a"></a>
-wxTextCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>LastActiveTextCtrl</b> () const</td></tr>
-<tr class="separator:a83f1309d98cfa9e61f04e2df54f57b0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a17bc9b2edb0ef53eee20c5f0617b9b1f"><td class="memItemLeft" align="right" valign="top"><a id="a17bc9b2edb0ef53eee20c5f0617b9b1f" name="a17bc9b2edb0ef53eee20c5f0617b9b1f"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>LastActiveTextCtrl</b> (wxTextCtrl *last)</td></tr>
-<tr class="separator:a17bc9b2edb0ef53eee20c5f0617b9b1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8a2e8c01c17181f9cc52e1930f299b60"><td class="memItemLeft" align="right" valign="top"><a id="a8a2e8c01c17181f9cc52e1930f299b60" name="a8a2e8c01c17181f9cc52e1930f299b60"></a>
 const std::vector&lt; <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetCodeStylesList</b> () const</td></tr>
 <tr class="memdesc:a8a2e8c01c17181f9cc52e1930f299b60"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which styles affect how code is displayed? <br /></td></tr>
@@ -1146,11 +1232,19 @@ maximaHelpFormat&#160;</td><td class="memItemRight" valign="bottom"><b>MaximaHel
 <tr class="memitem:a112547a8de4f9bf7d7d7d9842c4a381d"><td class="memItemLeft" align="right" valign="top"><a id="a112547a8de4f9bf7d7d7d9842c4a381d" name="a112547a8de4f9bf7d7d7d9842c4a381d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>MaximaHelpFormat</b> (maximaHelpFormat format)</td></tr>
 <tr class="separator:a112547a8de4f9bf7d7d7d9842c4a381d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a923edf9cb3b793c049d2a6577e7aa6d6"><td class="memItemLeft" align="right" valign="top"><a id="a923edf9cb3b793c049d2a6577e7aa6d6" name="a923edf9cb3b793c049d2a6577e7aa6d6"></a>
+std::random_device::result_type&#160;</td><td class="memItemRight" valign="bottom"><b>RandomEntropy</b> ()</td></tr>
+<tr class="memdesc:a923edf9cb3b793c049d2a6577e7aa6d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">One sample of OS entropy (std::random_device). <br /></td></tr>
+<tr class="separator:a923edf9cb3b793c049d2a6577e7aa6d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd93deb669b7d063dd856ee425803232"><td class="memItemLeft" align="right" valign="top"><a id="abd93deb669b7d063dd856ee425803232" name="abd93deb669b7d063dd856ee425803232"></a>
+std::default_random_engine &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>RandomEngine</b> ()</td></tr>
+<tr class="memdesc:abd93deb669b7d063dd856ee425803232"><td class="mdescLeft">&#160;</td><td class="mdescRight">The pseudo-random engine, e.g. to feed a distribution. <br /></td></tr>
+<tr class="separator:abd93deb669b7d063dd856ee425803232"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a56f215c6fb33a7d594a2212377204370"><td class="memItemLeft" align="right" valign="top">std::int_fast32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a56f215c6fb33a7d594a2212377204370">CellCfgCnt</a> () const</td></tr>
 <tr class="memdesc:a56f215c6fb33a7d594a2212377204370"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> counter that increases every time we need to recalculate all worksheet cells.  <br /></td></tr>
 <tr class="separator:a56f215c6fb33a7d594a2212377204370"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a030f46a360020a9351b21e77681b7814"><td class="memItemLeft" align="right" valign="top"><a id="a030f46a360020a9351b21e77681b7814" name="a030f46a360020a9351b21e77681b7814"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>RecalculateForce</b> ()</td></tr>
+<tr class="memitem:a030f46a360020a9351b21e77681b7814"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a030f46a360020a9351b21e77681b7814">RecalculateForce</a> ()</td></tr>
+<tr class="memdesc:a030f46a360020a9351b21e77681b7814"><td class="mdescLeft">&#160;</td><td class="mdescRight">Force every cell to be recalculated on the next layout pass.  <br /></td></tr>
 <tr class="separator:a030f46a360020a9351b21e77681b7814"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
@@ -1179,17 +1273,19 @@ static double&#160;</td><td class="memItemRight" valign="bottom"><b>GetMaxZoomFa
 static const wxString&#160;</td><td class="memItemRight" valign="bottom"><b>CharsNeedingQuotes</b> ()</td></tr>
 <tr class="memdesc:a8a316674c3d2149c2e0c9aa55f19ca99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a list of chars we need to escape in maxima. <br /></td></tr>
 <tr class="separator:a8a316674c3d2149c2e0c9aa55f19ca99"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a84ae99402a1ca9528502213714d4f5f2"><td class="memItemLeft" align="right" valign="top"><a id="a84ae99402a1ca9528502213714d4f5f2" name="a84ae99402a1ca9528502213714d4f5f2"></a>
-static bool&#160;</td><td class="memItemRight" valign="bottom"><b>GetAutoWrapCode</b> ()</td></tr>
-<tr class="memdesc:a84ae99402a1ca9528502213714d4f5f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do we want to have automatic line breaks for code cells? <br /></td></tr>
-<tr class="separator:a84ae99402a1ca9528502213714d4f5f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acb3b736ae43efbed965482e4bbb50fd0"><td class="memItemLeft" align="right" valign="top"><a id="acb3b736ae43efbed965482e4bbb50fd0" name="acb3b736ae43efbed965482e4bbb50fd0"></a>
 static const wxString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetStyleName</b> (<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a> textStyle)</td></tr>
 <tr class="separator:acb3b736ae43efbed965482e4bbb50fd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c02a3cf06a1d52dd15bbba628b0899c"><td class="memItemLeft" align="right" valign="top"><a id="a2c02a3cf06a1d52dd15bbba628b0899c" name="a2c02a3cf06a1d52dd15bbba628b0899c"></a>
-static wxColour&#160;</td><td class="memItemRight" valign="bottom"><b>InvertColour</b> (wxColour col)</td></tr>
-<tr class="memdesc:a2c02a3cf06a1d52dd15bbba628b0899c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inverts a color: In 2020 wxColor still lacks this functionality. <br /></td></tr>
-<tr class="separator:a2c02a3cf06a1d52dd15bbba628b0899c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72e96b60fcbb9d6499ab07a391845717"><td class="memItemLeft" align="right" valign="top">static const std::vector&lt; std::pair&lt; <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>, wxString &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a72e96b60fcbb9d6499ab07a391845717">StyleConfigKeys</a> ()</td></tr>
+<tr class="memdesc:a72e96b60fcbb9d6499ab07a391845717"><td class="mdescLeft">&#160;</td><td class="mdescRight">The single source of truth mapping each persisted text style to its config-key prefix.  <br /></td></tr>
+<tr class="separator:a72e96b60fcbb9d6499ab07a391845717"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b6d1a9446076037957651c1c7e7a39e"><td class="memItemLeft" align="right" valign="top">static const std::vector&lt; <a class="el" href="structConfiguration_1_1ScalarSetting.html">ScalarSetting</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#a2b6d1a9446076037957651c1c7e7a39e">ScalarConfigSettings</a> ()</td></tr>
+<tr class="memdesc:a2b6d1a9446076037957651c1c7e7a39e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The single source of truth pairing each mechanical scalar setting's config key with the member caching it.  <br /></td></tr>
+<tr class="separator:a2b6d1a9446076037957651c1c7e7a39e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2514c55628afd01670a63f6205a5db1c"><td class="memItemLeft" align="right" valign="top"><a id="a2514c55628afd01670a63f6205a5db1c" name="a2514c55628afd01670a63f6205a5db1c"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>SystemIsDark</b> ()</td></tr>
+<tr class="memdesc:a2514c55628afd01670a63f6205a5db1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the OS reports a dark appearance (false where wx cannot tell). <br /></td></tr>
+<tr class="separator:a2514c55628afd01670a63f6205a5db1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a408780614dd19920537cfdc7310115f2"><td class="memItemLeft" align="right" valign="top"><a id="a408780614dd19920537cfdc7310115f2" name="a408780614dd19920537cfdc7310115f2"></a>
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>MaximaDefaultLocation</b> ()</td></tr>
 <tr class="memdesc:a408780614dd19920537cfdc7310115f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">The auto-detected maxima location. <br /></td></tr>
@@ -1221,42 +1317,14 @@ static void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaximaLang<
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>GetMaximaLang</b> ()</td></tr>
 <tr class="separator:a01d1466e475d37cad087d2222628ff60"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Data Fields</h2></td></tr>
-<tr class="memitem:a4cc5854a61550156bec48716d3590ca6"><td class="memItemLeft" align="right" valign="top"><a id="a4cc5854a61550156bec48716d3590ca6" name="a4cc5854a61550156bec48716d3590ca6"></a>
-StringHash&#160;</td><td class="memItemRight" valign="bottom"><b>m_maximaOperators</b></td></tr>
-<tr class="memdesc:a4cc5854a61550156bec48716d3590ca6"><td class="mdescLeft">&#160;</td><td class="mdescRight">All maxima operator names we know. <br /></td></tr>
-<tr class="separator:a4cc5854a61550156bec48716d3590ca6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac7cc5d016e720a60c689580425a59df9"><td class="memItemLeft" align="right" valign="top"><a id="ac7cc5d016e720a60c689580425a59df9" name="ac7cc5d016e720a60c689580425a59df9"></a>
-wxEnvVariableHashMap&#160;</td><td class="memItemRight" valign="bottom"><b>m_maximaEnvVars</b></td></tr>
-<tr class="separator:ac7cc5d016e720a60c689580425a59df9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afe20fbb21d8625c5d6cbe6617b8477c7"><td class="memItemLeft" align="right" valign="top"><a id="afe20fbb21d8625c5d6cbe6617b8477c7" name="afe20fbb21d8625c5d6cbe6617b8477c7"></a>
-std::vector&lt; <a class="el" href="structConfiguration_1_1CharsExist.html">CharsExist</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_charsInFont</b></td></tr>
-<tr class="separator:afe20fbb21d8625c5d6cbe6617b8477c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c42ffe13fbafe492fe759f36c65ae3e"><td class="memItemLeft" align="right" valign="top"><a id="a0c42ffe13fbafe492fe759f36c65ae3e" name="a0c42ffe13fbafe492fe759f36c65ae3e"></a>
-StringBoolHash&#160;</td><td class="memItemRight" valign="bottom"><b>m_hideMarkerForThisMessage</b></td></tr>
-<tr class="separator:a0c42ffe13fbafe492fe759f36c65ae3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a81653dc3bf2b4b4b049dd78a0f1967cb"><td class="memItemLeft" align="right" valign="top"><a id="a81653dc3bf2b4b4b049dd78a0f1967cb" name="a81653dc3bf2b4b4b049dd78a0f1967cb"></a>
-<a class="el" href="classStyle.html">Style</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_styles</b> [<a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993a4ff5d935a79c3cd0c1e5d3a188645046">NUMBEROFSTYLES</a>]</td></tr>
-<tr class="separator:a81653dc3bf2b4b4b049dd78a0f1967cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5897be9039afeb0aa6e0edb510eafa11"><td class="memItemLeft" align="right" valign="top"><a id="a5897be9039afeb0aa6e0edb510eafa11" name="a5897be9039afeb0aa6e0edb510eafa11"></a>
-std::random_device&#160;</td><td class="memItemRight" valign="bottom"><b>m_rd</b></td></tr>
-<tr class="memdesc:a5897be9039afeb0aa6e0edb510eafa11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Our random device. <br /></td></tr>
-<tr class="separator:a5897be9039afeb0aa6e0edb510eafa11"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a919b6aa91aefacfbe6aafc806806035e"><td class="memItemLeft" align="right" valign="top"><a id="a919b6aa91aefacfbe6aafc806806035e" name="a919b6aa91aefacfbe6aafc806806035e"></a>
-std::default_random_engine&#160;</td><td class="memItemRight" valign="bottom"><b>m_eng</b></td></tr>
-<tr class="memdesc:a919b6aa91aefacfbe6aafc806806035e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Our random engine. <br /></td></tr>
-<tr class="separator:a919b6aa91aefacfbe6aafc806806035e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
+<tr class="memitem:a3eee9f8af1c849ef1970e0fd56ee8182"><td class="memItemLeft" align="right" valign="top"><a id="a3eee9f8af1c849ef1970e0fd56ee8182" name="a3eee9f8af1c849ef1970e0fd56ee8182"></a>
+static <a class="el" href="structConfiguration_1_1PerformanceStats.html">PerformanceStats</a>&#160;</td><td class="memItemRight" valign="bottom"><b>g_stats</b></td></tr>
+<tr class="separator:a3eee9f8af1c849ef1970e0fd56ee8182"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab8f221b042a343fa625bf28c347468e4"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classConfiguration.html#ab8f221b042a343fa625bf28c347468e4">m_configfileLocation_override</a></td></tr>
 <tr class="memdesc:ab8f221b042a343fa625bf28c347468e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where to store the configuration.  <br /></td></tr>
 <tr class="separator:ab8f221b042a343fa625bf28c347468e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a57fae948718b8b3a1ef02a21449e3ede"><td class="memItemLeft" align="right" valign="top"><a id="a57fae948718b8b3a1ef02a21449e3ede" name="a57fae948718b8b3a1ef02a21449e3ede"></a>
-static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>, wxString &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_styleNames</b></td></tr>
-<tr class="memdesc:a57fae948718b8b3a1ef02a21449e3ede"><td class="mdescLeft">&#160;</td><td class="mdescRight">The list of names for the worksheet's text styles. <br /></td></tr>
-<tr class="separator:a57fae948718b8b3a1ef02a21449e3ede"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The configuration storage for the current worksheet. </p>
@@ -1437,6 +1505,34 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 </div>
 </div>
+<a id="a5073fe626faad977cb95887f34da8bbd" name="a5073fe626faad977cb95887f34da8bbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5073fe626faad977cb95887f34da8bbd">&#9670;&#160;</a></span>GetDocumentCellPointers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classDocumentCellPointers.html">DocumentCellPointers</a> * Configuration::GetDocumentCellPointers </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The registry of special cells (selection, active cell, errors, ...) of this document. </p>
+<p>Cells constructed with this configuration register themselves here. Set by the <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a> that owns the CellPointers object; null for configurations that never construct cells (e.g. the temporary print configuration). The document-model half of the cell-pointer registry (null if none). </p>
+
+</div>
+</div>
 <a id="a1b3bbad38adef0ef4e544ff8b6d76cd9" name="a1b3bbad38adef0ef4e544ff8b6d76cd9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1b3bbad38adef0ef4e544ff8b6d76cd9">&#9670;&#160;</a></span>GetInterEquationSkip()</h2>
 
@@ -1575,6 +1671,34 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 </div>
 </div>
+<a id="a9f9787eb41e024c2cdd7970ae1e3f2d9" name="a9f9787eb41e024c2cdd7970ae1e3f2d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f9787eb41e024c2cdd7970ae1e3f2d9">&#9670;&#160;</a></span>GetWorkSheet()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classwxScrolled.html">wxScrolledCanvas</a> * Configuration::GetWorkSheet </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get the worksheet canvas this configuration storage is valid for. </p>
+<p>Deliberately typed as the generic scrolled-canvas base class: the cells only need window services (DPI, scroll offsets, accessibility parent), never the <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a> class itself. </p>
+
+</div>
+</div>
 <a id="a52eae5b3d909fc63a406c1a6c3c9a59b" name="a52eae5b3d909fc63a406c1a6c3c9a59b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a52eae5b3d909fc63a406c1a6c3c9a59b">&#9670;&#160;</a></span>GetWritableStyle()</h2>
 
@@ -1609,24 +1733,31 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 </div>
 </div>
-<a id="a059f2a73e613927c2367559c2d0f3d93" name="a059f2a73e613927c2367559c2d0f3d93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a059f2a73e613927c2367559c2d0f3d93">&#9670;&#160;</a></span>MakeColorDifferFromBackground()</h2>
+<a id="ab47f0eff43b0d7e3f812f2f2413723ac" name="ab47f0eff43b0d7e3f812f2f2413723ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab47f0eff43b0d7e3f812f2f2413723ac">&#9670;&#160;</a></span>OverlayScrollbars()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxColor Configuration::MakeColorDifferFromBackground </td>
+          <td class="memname">bool Configuration::OverlayScrollbars </td>
           <td>(</td>
-          <td class="paramtype">wxColor&#160;</td>
-          <td class="paramname"><em>color</em></td><td>)</td>
-          <td></td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Make this color differ from the background by a noticeable amount. </p>
-<p>Useful for black/white background theme changes </p>
+<p>Use GTK's overlay scrollbars on the worksheet? </p>
+<p>Off by default: the fading overlay indicator is a composited window, and while its animation runs (after every pointer or wheel event) GTK repaints the whole worksheet on every animation frame - see <a class="el" href="classWorksheet.html#a31f00c070f65b7afefde35d7d8b04de7" title="Apply the configuration&#39;s OverlayScrollbars() choice to this window.">Worksheet::ApplyOverlayScrollbarsSetting()</a>. Only used on wxGTK. </p>
 
 </div>
 </div>
@@ -1651,6 +1782,34 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 </div>
 </div>
+<a id="a030f46a360020a9351b21e77681b7814" name="a030f46a360020a9351b21e77681b7814"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a030f46a360020a9351b21e77681b7814">&#9670;&#160;</a></span>RecalculateForce()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Configuration::RecalculateForce </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Force every cell to be recalculated on the next layout pass. </p>
+<p>Bumps the global config counter (so every cell's ConfigChanged() reports dirty) AND notifies the view's layout engine to schedule a whole-document pass - the counter bump alone is invisible to the engine's per-cell dirty tracking, which would leave cells outside a pending bounded range stale. </p>
+
+</div>
+</div>
 <a id="a295a632df3661ad823bd4f8b604e6224" name="a295a632df3661ad823bd4f8b604e6224"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a295a632df3661ad823bd4f8b604e6224">&#9670;&#160;</a></span>ReportMultipleRedraws()</h2>
 
@@ -1671,14 +1830,127 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 </div>
 </div>
-<a id="aaeb8c0c2befdd370b44e0aaa89db4efc" name="aaeb8c0c2befdd370b44e0aaa89db4efc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaeb8c0c2befdd370b44e0aaa89db4efc">&#9670;&#160;</a></span>Scale_Px()</h2>
+<a id="aacf0975759fb9a22373b1611989300a5" name="aacf0975759fb9a22373b1611989300a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacf0975759fb9a22373b1611989300a5">&#9670;&#160;</a></span>RequestAdjustWorksheetSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Configuration::RequestAdjustWorksheetSize </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ask the view (if any) to re-adjust its worksheet (scroll) size. </p>
+<p><a class="el" href="classA.html">A</a> cell that changed height calls this so the view recomputes its virtual size, without the cell layer depending on the <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a> class. Mirrors <a class="el" href="classConfiguration.html#af4b0a3094f44b6d504d24aa0e26ac2fd" title="Ask the view (if any) to recalculate the layout starting at the given group cell.">RequestRecalculate()</a>; a no-op for configurations without a view (printing, tests). The "needs adjustment" flag itself lives on the <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a>. </p>
+
+</div>
+</div>
+<a id="af4b0a3094f44b6d504d24aa0e26ac2fd" name="af4b0a3094f44b6d504d24aa0e26ac2fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4b0a3094f44b6d504d24aa0e26ac2fd">&#9670;&#160;</a></span>RequestRecalculate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Configuration::RequestRecalculate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classGroupCell.html">GroupCell</a> *&#160;</td>
+          <td class="paramname"><em>group</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ask the view (if any) to recalculate the layout starting at the given group cell. </p>
+<p>How <a class="el" href="classGroupCell.html#a4e11bf61fa61bf441d5790c7db5269f0" title="Mark this group as needing a recalculation.">GroupCell::MarkNeedsRecalculate()</a> reaches the view without the cells depending on the <a class="el" href="classWorksheet.html" title="The canvas that contains the spreadsheet the whole program is about.">Worksheet</a> class. <a class="el" href="classA.html">A</a> no-op for configurations without a view (printing, tests). </p>
+
+</div>
+</div>
+<a id="a381d3cc5d3720043c2be67719901caaf" name="a381d3cc5d3720043c2be67719901caaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a381d3cc5d3720043c2be67719901caaf">&#9670;&#160;</a></span>RequestRecalculateAll()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Configuration::RequestRecalculateAll </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ask the view to schedule a recalculation of the WHOLE worksheet. </p>
+<p><a class="el" href="classConfiguration.html#a030f46a360020a9351b21e77681b7814" title="Force every cell to be recalculated on the next layout pass.">RecalculateForce()</a> bumps a global counter that flips every cell's ConfigChanged() dirty at once (see <a class="el" href="classConfiguration.html#a56f215c6fb33a7d594a2212377204370" title="A counter that increases every time we need to recalculate all worksheet cells.">CellCfgCnt()</a>); there is no per-cell notification, so the view's layout engine would not otherwise learn that the cells outside a pending bounded range became dirty. This tells it to lay the whole document out. <a class="el" href="classA.html">A</a> no-op for configurations without a view (printing, tests without a worksheet). </p>
+
+</div>
+</div>
+<a id="a2b6d1a9446076037957651c1c7e7a39e" name="a2b6d1a9446076037957651c1c7e7a39e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b6d1a9446076037957651c1c7e7a39e">&#9670;&#160;</a></span>ScalarConfigSettings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; <a class="el" href="structConfiguration_1_1ScalarSetting.html">Configuration::ScalarSetting</a> &gt; &amp; Configuration::ScalarConfigSettings </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The single source of truth pairing each mechanical scalar setting's config key with the member caching it. </p>
+<p><a class="el" href="classConfiguration.html#ac45a218b4f09c6a4c649e0f875dbbe44" title="Read the config from the wxConfig object.">ReadConfig()</a> and <a class="el" href="classConfiguration.html#a4f7f692a8178c2062765ddafd0fd4782" title="Saves the style settings.">WriteStyles()</a> both iterate this table, so a setting can never be read and written under mismatched keys (which used to cause settings to silently fail to round-trip). Settings whose read or write needs additional logic (value clamping, format migration, the randomized configID) are handled individually instead of being listed here. Persisting a new plain scalar setting is a one-line edit here. </p>
+
+</div>
+</div>
+<a id="ac44fbe13eb2416c851ed93e41095aed5" name="ac44fbe13eb2416c851ed93e41095aed5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac44fbe13eb2416c851ed93e41095aed5">&#9670;&#160;</a></span>Scale_Px()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">long Configuration::Scale_Px </td>
+          <td class="memname">wxCoord Configuration::Scale_Px </td>
           <td>(</td>
           <td class="paramtype">double&#160;</td>
           <td class="paramname"><em>px</em></td><td>)</td>
@@ -1689,6 +1961,34 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 <p>Scales a distance [in pixels] according to the zoom factor. </p>
 <p>Is used for displaying/printing/exporting of text/maths. </p>
+
+</div>
+</div>
+<a id="ac9ceeb2c99fefd71b78a64f479308916" name="ac9ceeb2c99fefd71b78a64f479308916"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9ceeb2c99fefd71b78a64f479308916">&#9670;&#160;</a></span>ScreenReaderAnnouncesMathML()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Configuration::ScreenReaderAnnouncesMathML </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Announce maxima's output to screen readers as MathML? </p>
+<p>With false (the default) the accessible name of a math cell is its linear maths text (ToString()); with true it is the cell's MathML representation, for screen readers that can speak MathML properly. </p>
 
 </div>
 </div>
@@ -1717,6 +2017,7 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 </div><div class="memdoc">
 
 <p>Sets the auto wrap mode. </p>
+<p>Out-of-range values (including the pre-tri-state legacy value 3 that old configurations persist) are clamped to "text only", so code wrapping is strictly opt-in.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">autoWrap</td><td><ul>
@@ -1799,6 +2100,34 @@ static std::unordered_map&lt; <a class="el" href="TextStyle_8h.html#a68ac52da612
 
 <p>Sets the zoom factor the worksheet is displayed at. </p>
 <p><a class="el" href="classA.html">A</a> comparison operator for wxImage. </p>
+
+</div>
+</div>
+<a id="a72e96b60fcbb9d6499ab07a391845717" name="a72e96b60fcbb9d6499ab07a391845717"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72e96b60fcbb9d6499ab07a391845717">&#9670;&#160;</a></span>StyleConfigKeys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; std::pair&lt; <a class="el" href="TextStyle_8h.html#a68ac52da6129614b3fa14e7c828c1993">TextStyle</a>, wxString &gt; &gt; &amp; Configuration::StyleConfigKeys </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The single source of truth mapping each persisted text style to its config-key prefix. </p>
+<p><a class="el" href="classConfiguration.html#ae213e1200fd1ed659c4890d33d282b32" title="Reads the style settings.">ReadStyles()</a> and <a class="el" href="classConfiguration.html#a4f7f692a8178c2062765ddafd0fd4782" title="Saves the style settings.">WriteStyles()</a> both iterate this list, so a style can never be read and written under mismatched keys (which used to cause settings to silently fail to round-trip). Adding a persisted style is a one-line edit here. </p>
 
 </div>
 </div>

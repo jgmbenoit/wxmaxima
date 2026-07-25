@@ -107,7 +107,7 @@ Public Types</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a3de8a6b955f99bb7a534c6ddfb47f9d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The network states that can be passed to <a class="el" href="classStatusBar.html#addf51766d62198da4dd162f7f2a05c6f" title="Informs the status bar about networking events.">NetworkStatus()</a> <br /></td></tr>
 <tr class="separator:a3de8a6b955f99bb7a534c6ddfb47f9d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af1235c09bed081ebb46dbd8b264f5c96"><td class="memItemLeft" align="right" valign="top"><a id="af1235c09bed081ebb46dbd8b264f5c96" name="af1235c09bed081ebb46dbd8b264f5c96"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>MaximaStatus</b> { <br />
+<tr class="memitem:af1235c09bed081ebb46dbd8b264f5c96"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">MaximaStatus</a> { <br />
 &#160;&#160;<b>wait_for_start</b>
 , <b>process_wont_start</b>
 , <b>sending</b>
@@ -121,6 +121,9 @@ Public Types</h2></td></tr>
 &#160;&#160;<b>transferring</b>
 , <b>userinput</b>
 , <b>maximaerror</b>
+, <a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96a4420d8cdc87e59da070dc288d199b1b3">debugging</a>
+, <br />
+&#160;&#160;<a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96a6622d76440ce861af9b538f762e7fe68">lispmode</a>
 , <b>disconnected</b>
 <br />
  }</td></tr>
@@ -153,17 +156,17 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SetMaximaCPUPercentag
 <tr class="memdesc:a47625898d570191fc10f684df87c8b46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inform the status bar how many percents of the available CPU power maxima uses. <br /></td></tr>
 <tr class="separator:a47625898d570191fc10f684df87c8b46"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac86400a6f7fafecd1ccba3021c49d60a"><td class="memItemLeft" align="right" valign="top"><a id="ac86400a6f7fafecd1ccba3021c49d60a" name="ac86400a6f7fafecd1ccba3021c49d60a"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateStatusMaximaBusy</b> (MaximaStatus status, std::size_t bytesFromMaxima)</td></tr>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateStatusMaximaBusy</b> (<a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">MaximaStatus</a> status, std::size_t bytesFromMaxima)</td></tr>
 <tr class="separator:ac86400a6f7fafecd1ccba3021c49d60a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a99984d665335fb0e11317b92213b4a48"><td class="memItemLeft" align="right" valign="top"><a id="a99984d665335fb0e11317b92213b4a48" name="a99984d665335fb0e11317b92213b4a48"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>SetStatusText</b> (wxString statusText)</td></tr>
+<tr class="memitem:a99984d665335fb0e11317b92213b4a48"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classStatusBar.html#a99984d665335fb0e11317b92213b4a48">SetStatusText</a> (wxString statusText)</td></tr>
+<tr class="memdesc:a99984d665335fb0e11317b92213b4a48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the left status text.  <br /></td></tr>
 <tr class="separator:a99984d665335fb0e11317b92213b4a48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a931364471d31fa5f5f6cf77b97539eea"><td class="memItemLeft" align="right" valign="top"><a id="a931364471d31fa5f5f6cf77b97539eea" name="a931364471d31fa5f5f6cf77b97539eea"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>StatusMsgDClick</b> (wxCommandEvent &amp;ev)</td></tr>
-<tr class="separator:a931364471d31fa5f5f6cf77b97539eea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36ec3fb011405edc1eeaf04e2e265a4d"><td class="memItemLeft" align="right" valign="top"><a id="a36ec3fb011405edc1eeaf04e2e265a4d" name="a36ec3fb011405edc1eeaf04e2e265a4d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>StatusMsgDClick</b> (wxMouseEvent &amp;ev)</td></tr>
+<tr class="separator:a36ec3fb011405edc1eeaf04e2e265a4d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aafd10acd69eebaeb08a1ddb00dbee49d"><td class="memItemLeft" align="right" valign="top"><a id="aafd10acd69eebaeb08a1ddb00dbee49d" name="aafd10acd69eebaeb08a1ddb00dbee49d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>OnSize</b> (wxSizeEvent &amp;event)</td></tr>
 <tr class="separator:aafd10acd69eebaeb08a1ddb00dbee49d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -176,7 +179,58 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>HandleTimerEvent</b> 
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The class that draws the status bar. </p>
-</div><hr/>The documentation for this class was generated from the following files:<ul>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="af1235c09bed081ebb46dbd8b264f5c96" name="af1235c09bed081ebb46dbd8b264f5c96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1235c09bed081ebb46dbd8b264f5c96">&#9670;&#160;</a></span>MaximaStatus</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">StatusBar::MaximaStatus</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="af1235c09bed081ebb46dbd8b264f5c96a4420d8cdc87e59da070dc288d199b1b3" name="af1235c09bed081ebb46dbd8b264f5c96a4420d8cdc87e59da070dc288d199b1b3"></a>debugging&#160;</td><td class="fielddoc"><p><a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s Lisp is stopped in a debugger (e.g. sbcl's LDB). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1235c09bed081ebb46dbd8b264f5c96a6622d76440ce861af9b538f762e7fe68" name="af1235c09bed081ebb46dbd8b264f5c96a6622d76440ce861af9b538f762e7fe68"></a>lispmode&#160;</td><td class="fielddoc"><p><a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s reader is in Lisp mode (after to_lisp() / a MAXIMA&gt; prompt). </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a99984d665335fb0e11317b92213b4a48" name="a99984d665335fb0e11317b92213b4a48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99984d665335fb0e11317b92213b4a48">&#9670;&#160;</a></span>SetStatusText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void StatusBar::SetStatusText </td>
+          <td>(</td>
+          <td class="paramtype">wxString&#160;</td>
+          <td class="paramname"><em>statusText</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Set the left status text. </p>
+<p>Skips unchanged text: wxStaticText::SetLabel() re-sizes the label even for identical text, which on wxGTK re-layouts (and repaints) the whole frame - too expensive for a setter that is called from the idle loop. </p>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
 <li>src/<a class="el" href="StatusBar_8h_source.html">StatusBar.h</a></li>
 <li>src/<a class="el" href="StatusBar_8cpp.html">StatusBar.cpp</a></li>
 </ul>

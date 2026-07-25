@@ -2,17 +2,17 @@ var indexSectionsWithContent =
 {
   0: "_abcdefghijklmnopqrstuvwxy~р",
   1: "abcdefghijlmnopqrstuvwx",
-  2: "dnp",
+  2: "dnpw",
   3: "abcdefghilmnoprstuvwx",
   4: "_abcdefghijklmnopqrstuvwx~",
-  5: "_bcdeghilmnpstvwxy",
-  6: "cotuv",
-  7: "acdefghint",
-  8: "adeghiklmnrstuvw",
-  9: "eos",
+  5: "_bcdeghiklmnpstvwxy",
+  6: "coptuv",
+  7: "acdefghikmnpt",
+  8: "acdeghiklmnrstuvw",
+  9: "emos",
   10: "abcdm",
   11: "mtu",
-  12: "abcdeimprstwр"
+  12: "abcdeimoprstwр"
 };
 
 var indexSectionNames =

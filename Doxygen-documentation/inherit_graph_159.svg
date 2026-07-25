@@ -11,9 +11,9 @@
 <!-- Node0 -->
 <g id="node1" class="node">
 <title>Node0</title>
-<g id="a_node1"><a xlink:href="classmux__using__with.html" target="_top" xlink:title="Mux entity brief description Detailed description of this mux design element.">
+<g id="a_node1"><a xlink:href="classInnerCellIterator.html" target="_top" xlink:title="Iterates the inner cells of a cell.">
 <polygon fill="white" stroke="#666666" points="96,-19 0,-19 0,0 96,0 96,-19"/>
-<text text-anchor="middle" x="48" y="-7" font-family="Helvetica,sans-Serif" font-size="10.00">mux_using_with</text>
+<text text-anchor="middle" x="48" y="-7" font-family="Helvetica,sans-Serif" font-size="10.00">InnerCellIterator</text>
 </a>
 </g>
 </g>

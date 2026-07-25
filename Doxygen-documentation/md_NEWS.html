@@ -73,6 +73,186 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><ul>
+<li>Windows: the <a class="el" href="classwxMaxima.html">wxMaxima</a> window and taskbar button again show the <a class="el" href="classwxMaxima.html">wxMaxima</a> logo instead of the generic wxWidgets "W" icon. The window icon now also falls back to the logo compiled into the binary, so it no longer depends solely on the .ico resource being the one Windows selects.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md802"></a>
+26.07.1</h1>
+<p>This release contains an unusually large batch of improvements &ndash; many of them developed with substantial help from the AI assistants <b>Claude</b> and <b>Fable</b>: dark mode for the whole Windows user interface, native Windows-on-Arm builds, numerous speedups, and a large number of bug and stability fixes.</p>
+<ul>
+<li>On Windows, switching to dark mode now also darkens the native user interface (menus, toolbars, sidebars, dialogs), not just the worksheet. wxWidgets can only enable this during application startup, so the saved appearance is now applied before the main window is created. (Toggling the appearance while <a class="el" href="classwxMaxima.html">wxMaxima</a> is running may still need a restart to fully re-theme the native controls &ndash; a Windows limitation.)</li>
+<li>Native Windows-on-Arm (ARM64) builds: each release now includes a self-contained portable ZIP for ARM64 Windows, built natively with the clang-aarch64 toolchain. Unzip it and run wxmaxima.exe &ndash; no installer and no separate runtime needed.</li>
+<li>The worksheet diff viewer now shows changes inside a folded (collapsed) section instead of silently ignoring them: the cell alignment used to walk only the visible top-level cells, so two worksheets that differed solely inside a fold looked identical in the diff. Folded content is now expanded in the diff view and highlighted like any other change.</li>
+<li>Typing "(" at the horizontal cursor opens a new code cell containing "()" with the caret between the parens again, like "[", "{" and "\"" do. <a class="el" href="classA.html">A</a> refactor had left the caret in front of the opening paren instead.</li>
+<li>On builds with accessibility support (e.g. Windows) the configuration dialog gained an "Accessibility" tab: <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s output can now be announced to screen readers either as maths in linear text form (the default) or as MathML (wrapped in a complete namespaced &lt;math&gt; document), for screen readers that can speak MathML.</li>
+<li>Speedup: "Replace All" no longer schedules a re-layout of the whole worksheet - only the cells that actually contained the search text are re-laid-out.</li>
+<li>Speedup: scrolling to a cell whose position isn't known yet (and the caret-visibility check) now schedules a re-layout targeted at that cell instead of one spanning the whole worksheet.</li>
+<li>The statistics sidebar now grows its scrollable height to its wrapped button rows, like the other sidebars: when the sidebar was narrow, the buttons below the fold could neither be shown nor scrolled to.</li>
+<li>The POT file for translators now also includes the translatable strings from the source subdirectories (cells, sidebars, wizards, ...): the extraction glob was flat and silently dropped them.</li>
+<li>Evaluating a cell whose input is commented out entirely now removes the cell's stale output. Previously such a cell was skipped silently while a multi-cell evaluation advanced past it, keeping output that no longer matches the input.</li>
+<li>LDB mode: after answering an ldb&gt; prompt (or clicking elsewhere), the next prompt's input line could no longer be reached - clicking into it did nothing and keystrokes opened a new worksheet cell instead. The LDB prompt now engages the full question machinery, so clicking into the cell that holds the prompt reopens its input line, and pressing Enter falls back to the prompt's answer even if the cursor wandered off it. The pending prompt is also cleaned up when the Lisp process ends.</li>
+<li>File name arguments (openr(), read_matrix(), load(), demo(), ...) now autocomplete bash-style: the popup lists the directory the partial name points into, typing narrows the list and Backspace widens it again, and choosing a directory descends into it and keeps completing there. Several edge cases (the editor's auto-added closing quote, a spurious leading "/" at the top level, and completion in a still-unsaved worksheet) were fixed too.</li>
+<li>Fixed a layout bug where the width of parenthesized content was underestimated: in partially-broken nested parenthesis/fraction/subscript constructs, cells inside a fraction could be drawn at the full font size while the surrounding parenthesis used the reduced-size extents. Composite cells now always re-lay-out their children at the right font size, and each cell remembers (and drawing verifies) the font size it was laid out with.</li>
+<li>Fixed a hang when a worksheet contained an image that could not be rendered (a broken or empty <code>&lt;img&gt;</code>): querying the size of the not-yet-rendered bitmap tripped a wxWidgets assertion. Found by the layout/paint fuzzer.</li>
+<li>Fixed an assertion/crash when cutting or copying cells while the bitmap or SVG clipboard flavor was enabled: the off-screen renderer that draws the copied cells no longer trips the configuration teardown check.</li>
+<li>Repaired the lisp mode.</li>
+<li>Repaired the maxima debugger mode</li>
+<li>Repaired the SBCL debugger (LDB) mode</li>
+<li>Status bar pictograms for lisp and debugger modes</li>
+<li>Many Speedups</li>
+<li><a class="el" href="classA.html">A</a> complete stability review using a Fable-Class AI</li>
+<li>Speedup: merely moving the mouse across the worksheet no longer repaints the whole visible worksheet at up to full frame rate. On GTK the worksheet now uses classic scrollbars by default (the overlay ones forced full-window repaints; a configuration option brings them back), the paint routine redraws each damaged rectangle separately, and needless idle re-layouts of the sidebars, status bar and performance monitor were removed. New "Worksheet repaints" / "Full-window repaints" counters in the performance monitor make such regressions easy to spot.</li>
+<li>Refactored the code into smaller, individually testable classes</li>
+<li>Added automatic tests for most recurring bugs</li>
+<li>More counters in the performance monitor</li>
+<li>Corrupt or hostile .wxmx files now fail cleanly instead of hanging: a damaged archive no longer wedges a batch run in an endless "Save As" loop, absurd watch-variable or active-cell counts no longer drive near-endless loops, and an over-large content.xml is read only up to a sane limit (a decompression-bomb guard). Guarded by a new corrupt_wxmx_smoke test. The .wxmx document-version check is now parsed locale-independently.</li>
+<li>Fixed: when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> asks a question the input cell for the answer appeared above the question instead of below it.</li>
+<li>Restarting <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> no longer spawns a new gnuplot process to probe which graphics terminals gnuplot supports: if the restarted <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> reports the same gnuplot as before, the answer from the first probe is reused.</li>
+<li>Stability: a failing save no longer risks stacking one "Saving failed!" dialog per autosave interval (the autosave timer restarted before the modal dialog was dismissed); the message is now shown once, after the handler that detected it has finished.</li>
+<li>Reading gnuplot's terminal-list reply and cached gnuplot source/data files can no longer loop forever on a stream that reports a read error instead of an end-of-file.</li>
+<li>Better prevention of leaked maxima processes</li>
+<li>Automatic line wrapping is now enabled for code cells</li>
+<li>Fixed: typing near the right edge of a wrapping text cell scrolled the worksheet sideways for no reason: the caret entered the horizontal scroll-into-view zone just before every automatic line wrap.</li>
+<li>Better authentication of maxima</li>
+<li>Animation frame rates are now floating-point.</li>
+<li>Windows: on shutdown <a class="el" href="classwxMaxima.html">wxMaxima</a> suppresses the OS hard-error message boxes ("this
+  application could not be started"</li>
+<li>several configuration-dialog settings were silently not saved when pressing OK</li>
+<li>The diff viewer now highlights, inside each changed cell, the exact words the matching cell of the other file doesn't contain (word-level inline diff</li>
+<li>Changing a cell's type (<a class="el" href="classCell.html" title="The base class all cell types the worksheet can consist of are derived from.">Cell</a> -&gt; Convert to code/text/section/...) can now be undone.</li>
+<li>The Microsoft Edge WebView2 loader license is now included in the third-party notices only on Windows builds that actually use it, i.e. built with webview support - not on Linux/Mac, nor on a Windows build with webview disabled.</li>
+<li>Bugfix: the "how long did layout take" log message printed a meaningless near-zero duration, and the time-sliced layout of the off-screen part of a huge worksheet was not actually time-limited.</li>
+<li>Code deduplication.</li>
+<li>Corrected the line wrapping position</li>
+<li>The diff viewer's panes can be scrolled as soon as they open, instead of only after the window is resized.</li>
+<li>The "return to the cell that is being evaluated" toolbar button now lights up when the evaluated cell is scrolled out of view, even when the text cursor is not inside it (previously it only reacted to the cell that held the cursor).</li>
+<li>Windows: a batch-mode run (wxmaxima &ndash;batch, typically started from a script) could appear to hang for seconds to minutes before its window opened</li>
+<li>Fixed a mangled maxima user directory when maxima is compiled with GCL (as Debian's and Ubuntu's maxima packages are) match.</li>
+<li>Fixed find-next getting stuck when a match was found in an input prompt</li>
+<li>Fixed broken equation-image links in HTML exports using the "bitmap" equation format</li>
+<li>Added an export safety-net regression test (test_WorksheetExport) covering HTML (all equation formats), LaTeX, .mac and .wxm export.</li>
+<li>Fixed math cells with subscripts, parenthesis or lists keeping stale spacing</li>
+<li>Added a layout-idempotency regression test: after zoom and canvas-size changes the converged layout must be identical to laying the same content out from scratch.</li>
+<li><a class="el" href="classConfiguration.html" title="The configuration storage for the current worksheet.">Configuration</a> changes that alter how text is displayed (e.g. drawing a multiplication dot instead of an asterisk) take effect on the next redraw again instead of requiring the cells to be rebuilt.</li>
+<li>The build now autodetects whether the wxWidgets webview and qa components are actually usable instead of failing to configure on installations whose wx-config advertises components that were never built. WXM_DISABLE_WEBVIEW/WXM_DISABLE_QA are still honored to force-disable them.</li>
+<li>Fixed a crash in builds without webview support: requesting help on a topic (e.g. <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s ?? command) with exactly one matching topic name accessed the topic list out of bounds - and showed the wrong topic when there were several.</li>
+<li>The help pane is now opened once per help request instead of once per matching topic name.</li>
+<li>Accessibility: screen readers now actually see the worksheet's contents.</li>
+<li>Accessibility: the symbol/Greek-letter/math sidebar buttons are now announced as named push buttons (by their description, e.g. "Greek small letter alpha") instead of anonymous panels.</li>
+<li>The Unicode characters sidebar can now be used from the keyboard</li>
+<li>Fixed copying/cutting a freshly drag-and-dropped image turning it into an "Image data had zero length" error: the copy no longer reads the image before its background load has finished.</li>
+<li>Fixed copying/cutting a range of cells losing every cell that follows an image, a page break, or a code cell with the "send known answers" flag: those cells' clipboard data was missing a separator, so the following cells were swallowed on paste.</li>
+<li>Windows: <a class="el" href="classwxMaxima.html">wxMaxima</a> now repairs its own .wxmx/.wxm/.mac file association on startup, so updating to a new install location no longer makes Windows "forget" which program opens .wxmx files.</li>
+<li>Windows: a new Help menu item registers <a class="el" href="classwxMaxima.html">wxMaxima</a> as the tool TortoiseSVN and TortoiseGit use to compare .wxmx files.</li>
+<li>Added a regression test guarding the worksheet's line-wrapping (line-breaking) layout pass.</li>
+<li>Snap package: opening a link in the system web browser (the manual, "visit website", <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s online documentation) now works. The confined snap reaches the host's default browser through the XDG Desktop Portal instead of trying to launch a browser that is not visible inside the sandbox &ndash; no browser is bundled and confinement stays strict.</li>
+<li>Find: a match found inside a cell's output now scrolls to the matching part of the output, even in a long output cell. Previously the view only scrolled to the top of the output because the matched item &ndash; if it had not been drawn yet &ndash; had no on-screen position, so the scroll fell back to the start of the output.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md804"></a>
+26.07.0</h1>
+<ul>
+<li>Fixed a crash on loading a worksheet containing an empty <code>&lt;img/&gt;</code> or <code>&lt;slideshow/&gt;</code> tag (found by the parser fuzzer).</li>
+<li>No longer lose an embedded image on save if the current build cannot decode it.</li>
+<li>The license dialog now has a second tab listing third-party component notices (e.g. the Microsoft Edge WebView2 loader shipped with the Windows builds).</li>
+<li>Added a regression test guarding matrix column widths against being frozen by a layout-time deadline.</li>
+<li>The "follow evaluation" toolbar button now lights up immediately when needed.</li>
+<li>Fixed matrices keeping stale (too narrow or too wide) column widths when a layout-time deadline interrupted their recalculation.</li>
+<li>Fixed short Text and Title cells flickering.</li>
+<li>Fixed data loss when trying to embed .svg.gz files into .wxmx files.</li>
+<li>wxWidgets 3.3 compatibility.</li>
+<li><a class="el" href="classA.html">A</a> proper Dark mode (dark sidebars, toolbars and menus require wxWidgets 3.3 and up)</li>
+<li>Many improvoements to the automatic tests</li>
+<li>Many batch mode improvements</li>
+<li>Many stability improvements</li>
+<li>Windows: pressing Ctrl+F now keeps the keyboard focus in the find dialog.</li>
+<li>Many diff viewer enhancements</li>
+<li>Corrected the find algorithm</li>
+<li><a class="el" href="classA.html">A</a> correctness review for all wizards.</li>
+<li>EditorCells again grow and shrink when the user adds and removes lines</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md805"></a>
+26.06.2</h1>
+<ul>
+<li><a class="el" href="classA.html">A</a> whole AI-driven safety review</li>
+<li>MSW only: .wxmx file contents were sometimes loaded twice</li>
+<li>Many diff viewer improvements</li>
+<li>Many find dialogue improvoements</li>
+<li>Corrected the table of contents showing only part of sections, sometimes.</li>
+<li>More responsivity when loading many images.</li>
+<li>Removed some visible glitches.</li>
+<li>Better implementation of the layout timeout.</li>
+<li>Fix layout of fractions inside exponents (e.g. <code>x^((a+b)/c)</code>).</li>
+<li>Don't leave orphaned <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> processes behind when <a class="el" href="classwxMaxima.html">wxMaxima</a> is killed by a signal or crashes.</li>
+<li>The crash dialogue now works on more systems.</li>
+<li>Another layout fix.</li>
+<li>Add a new command <code>wxmxdiff</code> (symlinked to <code>wxmaxima</code> on installation) which automatically opens in side-by-side diff comparison mode.</li>
+<li>More preparation for packaging</li>
+<li>Improve the randomness of the authentication token passed to <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>.</li>
+<li>Add a "Math layout strategy" radio box to the config.</li>
+<li>Better undo handling.</li>
+<li>Another try to make accessibility work.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md808"></a>
+26.06.1</h1>
+<ul>
+<li>Fix the Ctrl+F keyboard focus on MS Windows to correctly focus the find dialogue instead of leaving it on the worksheet.</li>
+<li>Fix syntax errors caused by sending duplicate/consecutive command delimiters to <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> by filtering out delimiter-only commands and correctly handling unicode non-breaking space characters during ending checks.</li>
+<li>Fix a rare access violation (crash) when activating or clicking on an <a class="el" href="classEditorCell.html" title="This class defines what the user sees as input cell.">EditorCell</a> that has a null or detached group cell pointer.</li>
+<li>Fix mouse capture lost warning messages by correctly marking mouse capture loss events as handled in the table of contents and worksheet.</li>
+<li>Fix the error status being immediately replaced by "awaiting input" on the status bar and taskbar when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> encounters an error.</li>
+<li>Fix layout recalculation of images and plots when window height changes (e.g. at startup or on vertical resizing).</li>
+<li>Fix duplicate evaluation triggers (sending known answers twice) when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> questions are received in multiple chunks.</li>
+<li>Fix scroll position tracking: call ScrolledAwayFromEvaluation(true) when the user manually scrolls so that the active cell is completely outside the visible portion of the worksheet.</li>
+<li>Fix inserting a new cell (via hCaret) on large worksheets causing the scroll range to shrink to the first screen and the view to jump to the top.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md809"></a>
+26.06.0</h1>
+<ul>
+<li>Optimize drawing during mouse moves (bracket autohide): redraw only the actual height of the cell, rather than drawing all the way to the absolute bottom coordinate.</li>
+<li>Change the "Jump to first error" menu item to "Jump to last error" and fix its implementation to scroll to the most recent error cell.</li>
+<li>Fix handling of to_lisp() and (to-maxima).</li>
+<li>Fix redundant <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> process spawns when opening worksheets and in batch mode.</li>
+<li><a class="el" href="classA.html">A</a> Diff Viewer that compares two wxmx files from the same origin that were saved with this <a class="el" href="classwxMaxima.html">wxMaxima</a> version or newer.</li>
+<li>Fix startup keyboard focus: The worksheet now correctly gains focus on application start.</li>
+<li>New <code>wx_matrix()</code> command for advanced matrix formatting (lines, headers, custom brackets).</li>
+<li>Persistent matrix formatting: <a class="el" href="classStyle.html" title="Text Style Definition.">Style</a> flags are now saved within the matrix object.</li>
+<li>Major XML performance optimization: Faster worksheet loading via hash-based attribute filtering.</li>
+<li>Improved XML integrity: Automated validation tests to prevent duplicate attributes and malformed files.</li>
+<li>Windows Accessibility: Fixed several bugs in the <code>wxAccessible</code> implementation for better screen reader support.</li>
+<li>Script rendering: Fixed issues where complex subscripts/superscripts would flatten into standard subscripts.</li>
+<li>High-DPI: Optimized SVG rendering and resolved redundant resource requests.</li>
+<li>Editor performance: Optimized drawing by rendering only visible text tokens.</li>
+<li>Non-interactive mode: Automated tests now skip most blocking modal dialogues.</li>
+<li>The log now contains errors maxima encountered.</li>
+<li>Many improvements to the Doxygen documentation.</li>
+<li>Fix the cursor position after autocompletion (#2090).</li>
+<li>Fix XML for saving as wxmx, when <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> warnings are displayed (#2092).</li>
+<li>Fix XML output for definite integrals. It was saved without the limits.</li>
+<li>Resolved a Crash on encountering some integrals (#2095)</li>
+<li><a class="el" href="classA.html">A</a> complete overhaul of the worksheet's layout and display engine.</li>
+<li>Opening &lt;file.wxmx&gt;#UUID opens the file and scrolls to the Group with that UUID</li>
+<li>Many stability improvements, most of these AI-driven (#2072, #2061)</li>
+<li>The size of subscripts is now calculated correctly</li>
+<li>The table of contents can now show section numbers</li>
+<li>Massive improvement of the search within the worksheet</li>
+<li>Ctrl+G now interrupts the current command again on MS windows</li>
+<li>Reduced the time windows in which <a class="el" href="classwxMaxima.html">wxMaxima</a> blocks because it is processing data</li>
+<li>Fixed a deadlock when closing the application while background autocompletion tasks were running.</li>
+<li>Fixed a bug where finding an item in an output cell didn't trigger a scroll to the found item.</li>
+<li>Fixed a bug where text from long output cells couldn't be selected if the beginning of the cell was scrolled out of view (#2069)</li>
+<li>MS Windows: The "maxima is running" indicator should now work correctly</li>
+<li>HI-DPI improvements</li>
+<li><a class="el" href="classA.html">A</a> few Autocompletion fixes</li>
+<li>Better SVGZ support</li>
+<li>Some fixes for selection of output</li>
+<li>Improved MathML and RTF output</li>
+<li>Big find-and-replace functionality additions</li>
+<li><a class="el" href="classA.html">A</a> compiler supporting C++20 is required now</li>
+<li>Files opened by double-clicking now have a consistent layout</li>
+<li>Added automatic tests and repaired others.</li>
+</ul>
+<h1><a class="anchor" id="autotoc_md810"></a>
+26.05.0</h1>
+<ul>
 <li>Fix search and replace. Before in a longer string - e.g. "aaaaaaaaa" only every second occurrence was replaced, when (e.g.) one wanted to replace "a" by "b".</li>
 <li>Update Hungarian and Russian translations.</li>
 <li>Fix crashes at startup on MacOS 26.2 "Tahoe" (#2060).</li>
@@ -82,8 +262,26 @@ $(function() {
 <li>Build system: Use C++20 by default, if the compiler supports it. C++14 still works.</li>
 <li>Build system: Fix compiling with C++20, C++23 and C++26.</li>
 <li>Fix webp support for wxWidgets &gt;= 3.3.0.</li>
+<li>Fix 2nd 'Special constant' button in the integrate wizard.</li>
+<li>Fix many issues in the integrate numerically menu (#2069). Also mentioned "QUADPACK" in the menu, so that one knows, from what <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> package these special functions come.</li>
+<li>Don't include dot files in the release archive (#2068).</li>
+<li>New compile option WXM_DISABLE_QA (#2064).</li>
+<li>Fix the 'Create a list from a list' menu (mentioned in the discussion forum).</li>
+<li>Fix the 'Extract nth element of a list' menu.</li>
+<li>Fix the 'Do for all list elements' menu.</li>
+<li>Fix the 'export list to csv file' and 'read list from csv file' menu. It was not working at all. Renamed to 'read nested list from csv file', the menu item is using read_nested_list(). Mentioned in the discussion forum.</li>
+<li>Fix the 'Apply a function to each list element' menu. Mentioned in the discussion forum.</li>
+<li>Fix the List/Push menu (wrong order of arguments). Mentioned in the discussion forum.</li>
+<li>Provide a relevant OSDescription in the top bar.</li>
+<li>Discard intermediate PNG plots from with_slider_draw (#2081).</li>
+<li><a class="el" href="classA.html">A</a> better 'List sort' wizard. (Mentioned in the discussion forum).</li>
+<li>Fix the Help-&gt;Example and Help-&gt;Apropos menus.</li>
+<li>Fix the Matrix-&gt;Row and columns operations-&gt;Remove rows or columns menu. Change to one 'Remove rows' and one 'Remove columns' menu.</li>
+<li>Fix statistics sidebar (wxbarsplot, wxboxplot, wxpiechart, mean, median, std were not working)</li>
+<li>Fix inconsistent behavior in the list menu (mentioned in the discussion forum)</li>
+<li>Make toolbar icons HDPI (#2074).</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md765"></a>
+<h1><a class="anchor" id="autotoc_md811"></a>
 26.01.0</h1>
 <ul>
 <li>Keep the wxm/mac difference when saving wxm/exporting mac. This omits unneeded comments (/* [<a class="el" href="classwxMaxima.html">wxMaxima</a>: input start ] */ (and input end) in a mac file (structural comments (section, ...) are still saved) and especially omits question/answer comments - they are unreadable by <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> (see #2014, not only wxm files but also mac files were problematic). At least the issue with mac files is solved.</li>
@@ -100,13 +298,13 @@ $(function() {
 <li>Fix a crash when deleting a text cell (#2041).</li>
 <li>Fix subscripts of greek letters (#2045).</li>
 <li>Fix the "Numerical solutions of polynomial" (with and without bigfloats) wizards. The allroots() and bfallroots() functions use only one argument, not two.</li>
-<li>Save the chosen invertion status in the configuration. Fixes issue #2049.</li>
+<li>Save the chosen inversion status in the configuration. Fixes issue #2049.</li>
 <li>Try to highlight input text that coincides with selected output text.</li>
 <li>diff() now doesn't add a ",1" if only the 1st derivate is meant.</li>
 <li><a class="el" href="classA.html">A</a> more consistent worksheet zoom feature.</li>
 <li><a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a>'s state should now be displayed in the windows task bar.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md766"></a>
+<h1><a class="anchor" id="autotoc_md812"></a>
 25.04.0</h1>
 <ul>
 <li>Use the (standard) wxWidgets log window instead of our own log pane. Less code to maintain, more features (e.g. clear log, save log). In "Release" builds the log window will be hidden (and can be enabled using View-&gt;Toggle log window, otherwise it is shown.</li>
@@ -121,7 +319,7 @@ $(function() {
 - Fix compiling with wxWidgets without webview.
 - HTML export/Mathjax: Don't remove 1st/last label char (#2003)
 
-@section autotoc_md767 25.01.0
+@section autotoc_md813 25.01.0
 
 - Remove the change label width popup menu (#1964).
   It was not working at all and caused crashes. And I think the
@@ -136,7 +334,7 @@ $(function() {
 - Fix the (Windows) crash in the suggestions menu (#1980).
 - HTML export: print the output labels on the left side.
 
-@section autotoc_md768 24.11.0
+@section autotoc_md814 24.11.0
 
 - A Spanish translation update by cyphra.
 - Resolved a crash when inverting the worksheet (#1951)
@@ -151,7 +349,7 @@ $(function() {
 - Allow Maxima strings with newlines. (#76)
 - Support Maxima which uses ABCL.
 
-@section autotoc_md769 24.08.0
+@section autotoc_md815 24.08.0
 
 - An advanced plotting tutorial
 - Try harder to kill maxima on closing it
@@ -178,7 +376,7 @@ $(function() {
 - On MS Windows one can now choose between Gnuplot and wGnuplot (#1934)
 - Fixed the error message about dual manifest files on MSVC
 
-@section autotoc_md770 24.05.0
+@section autotoc_md816 24.05.0
 
 - Faster discarding of maths that is too long to read
 - Resolved a crash on closing the last window (#1898)
@@ -212,13 +410,13 @@ $(function() {
 - On MSW wxWidgets &gt;=3.2 now is mandatory for getting high-DPI support
 - A backward-search fix (#1913)
 
-@section autotoc_md771 24.02.2
+@section autotoc_md817 24.02.2
 
 - Set maxima's LANG variable, not wxMaxima's LANG (#1897)
 - Sped up the communication between maxima and wxMaxima
 - Sometimes newlines in misc text from maxima got lost (#1894)
 
-@section autotoc_md772 24.02.1
+@section autotoc_md818 24.02.1
 
 - wxMaxima now correctly installs its icons (#1892)
 - A race condition on closing Maxima
@@ -231,7 +429,7 @@ $(function() {
 - Ctrl+Alt+M now restarts maxima
 - Added a Maxima/Memory menu
 
-@section autotoc_md773 24.02.0
+@section autotoc_md819 24.02.0
 
 - Faster start-up
 - Better performance directly after startup
@@ -264,7 +462,7 @@ $(function() {
 - Fix crash when exporting a worksheet with animations to TeX
 - Resolved a crash on closing a window (#1889)
 
-@section autotoc_md774 23.12.0
+@section autotoc_md820 23.12.0
 
 - Input text selection was cleared when right-clicking
   on it (#1845)
@@ -283,7 +481,7 @@ $(function() {
 - Hidden cells weren't restored from wxm files (#1855)
 - diff() no longer causes spurious multiplication dots (#1825)
 
-@section autotoc_md775 23.11.0
+@section autotoc_md821 23.11.0
 
 - Correctly draw the bracket of the cell under the cursor (#1811)
 - Maths display was corrupted if the window was temporarily not wide
@@ -303,7 +501,7 @@ $(function() {
 - Resolved many warnings from several static analysis tools
 - Fine-tuning of the "undo" function
 
-@section autotoc_md776 23.10.0
+@section autotoc_md822 23.10.0
 
 - A big rewrite to make the static analysis tools happy
 - Many stability improvements
@@ -321,7 +519,7 @@ $(function() {
 - Better error messages for bitmaps
 - Many additional bug fixes
 
-@section autotoc_md777 23.08.0
+@section autotoc_md823 23.08.0
 
 - Better print scaling
 - More consistent page size handling for printing
@@ -329,7 +527,7 @@ $(function() {
 - Resolved many warnings from cppcheck
 - A RegEx search
 
-@section autotoc_md778 23.07.0
+@section autotoc_md824 23.07.0
 
 - Printing: Made the page margins configurable (#1787)
 - Printing: We no more print page headers (#1791)
@@ -344,7 +542,7 @@ $(function() {
 - The cursor no more disappears (#1788)
 - Updated italian translation
 
-@section autotoc_md779 23.05.1
+@section autotoc_md825 23.05.1
 
 - Updated the Russian and Italian translation.
 - Process the command line option &lt;tt&gt;--maxima=\&lt;str\&gt;&lt;/tt&gt;.
@@ -356,7 +554,7 @@ $(function() {
   window width changes
 - 2D display of integrals had zero size (#1780)
 
-@section autotoc_md780 23.05.0
+@section autotoc_md826 23.05.0
 
 - Got rid of some compiler and cppcheck warnings
 - Big performance improvements
@@ -375,7 +573,7 @@ $(function() {
   of the parent process
 - wxMaxima no more tries to install its own fonts.
 
-@section autotoc_md781 23.04.1
+@section autotoc_md827 23.04.1
 
 - More config dialogue tweaks
 - MacOs: No more create config icons that aren't needed
@@ -386,7 +584,7 @@ $(function() {
 - Be aware that the MSW port recycles unused window IDs.
 - The load() command now again works with symbols as package names.
 
-@section autotoc_md782 23.04.0
+@section autotoc_md828 23.04.0
 
 - Made the GUI more responsive for functions with much output
 - Handle errors in the XML from maxima more gracefully
@@ -400,7 +598,7 @@ $(function() {
 - Resolved several asserts
 - Resolved a few small bugs in the autosave logic
 
-@section autotoc_md783 23.03.0
+@section autotoc_md829 23.03.0
 
 - Make sure all bitmaps are valid on High-DPI MacOs (#1749)
 - More styles consistency (#1753)
@@ -413,7 +611,7 @@ $(function() {
 - Completely rewrote the dockable-sidebars-stuff
 - Many files are now build on demand, not at configure time
 
-@section autotoc_md784 23.02.0
+@section autotoc_md830 23.02.0
 
 - Fix XML generation of wxmx documents (#1556)
 - A faster font cache
@@ -424,7 +622,7 @@ $(function() {
 - A separate style for operators (#1002)
 - A nicer ChangeLog
 
-@section autotoc_md785 22.12.0
+@section autotoc_md831 22.12.0
 
 - A cleaner status bar with double-click actions
 - Better display of labels
@@ -439,11 +637,11 @@ $(function() {
 - Faster saving of .wxmx files
 - Better toolbar bitmap handling
 
-@section autotoc_md786 22.11.1
+@section autotoc_md832 22.11.1
 
 - Repaired zooming the worksheet
 
-@section autotoc_md787 22.11.0
+@section autotoc_md833 22.11.0
 
 - Resolved an ID collision (#1726)
 - Faster restart of maxima (#1715)
@@ -456,7 +654,7 @@ $(function() {
 - Many windows build improvements
 - Resolved a crash on restarting maxima
 
-@section autotoc_md788 22.09.0
+@section autotoc_md834 22.09.0
 
 - Support for wxWidgets 3.1.7
 - The description field for wizards no more is a MouseOverToolTip
@@ -488,7 +686,7 @@ $(function() {
 - Better unicode handling (#1691)
 - Many additional bugfixes
 
-@section autotoc_md789 22.05.0:
+@section autotoc_md835 22.05.0:
 
 - Updated the Ukrainian translation
 - Added &lt;tt&gt;guess_exact_value&lt;/tt&gt; to the numeric menu.
@@ -510,14 +708,14 @@ $(function() {
 - The Cygwin build works again
 - Support for wxWidgets 3.1.6
 
-@section autotoc_md790 22.04.0:
+@section autotoc_md836 22.04.0:
 
 - A Russian translation update from Olesya Gerasimenko
 - Repaired drag-and-drop on MacOs (#1624)
 - Resolved a bug in parenthesis matching (#1649)
 - Faster startup logic
 
-@section autotoc_md791 22.03.0:
+@section autotoc_md837 22.03.0:
 
 - Add an compile option "WXM_INCLUDE_FONTS", which allows to
   specify, if additional fonts should be included.
@@ -544,7 +742,7 @@ $(function() {
 - Merging cells per keyboard shortcut works again (#1626)
 - Symbols buttons whose symbols the GUI font lacks are now hidden
 
-@section autotoc_md792 21.11.0:
+@section autotoc_md838 21.11.0:
 
 - Allow seeing all files in the file save dialog. (#1557)
 - Fix an error when using Alt up arrow (show previous command) (#1566)
@@ -562,15 +760,15 @@ $(function() {
 - Handle power events (#1607)
 - Fix ugly buttons in the sidebars with recent wxWidgets
 
-@section autotoc_md793 21.05.2:
+@section autotoc_md839 21.05.2:
 
 - The integral signs disappeared or were misplaced on some MS Windows computers
 
-@section autotoc_md794 21.05.1:
+@section autotoc_md840 21.05.1:
 
 - Resolved a segfault on printing that could be triggered on some computers
 
-@section autotoc_md795 21.05.0:
+@section autotoc_md841 21.05.0:
 
 - Long numbers now can be broken into lines
 - On Export long numbers sometimes got lost
@@ -584,7 +782,7 @@ $(function() {
   (before cyrillic, chinese and greek characters were missing).
 - Solved a crash when printing.
 
-@section autotoc_md796 21.04.0
+@section autotoc_md842 21.04.0
 
 - Fix visualization after "Evaluate all cells (Ctrl+Shift+R)" (bug #1512).</li>
 <li>Fix context sensitive help with F1 (bug #1508).</li>
@@ -598,7 +796,7 @@ $(function() {
 <li>Many external build scripts are now replaced by C++ and CMake commands.</li>
 <li><a class="el" href="classA.html">A</a> menu entry for when to invoke the debugger.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md797"></a>
+<h1><a class="anchor" id="autotoc_md843"></a>
 21.02.0</h1>
 <ul>
 <li><a class="el" href="classA.html">A</a> Spanish translation update by cyphra</li>
@@ -610,14 +808,14 @@ $(function() {
 <li>Made the time between autosaves configurable.</li>
 <li>Fixed an issue with reproducible builds.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md798"></a>
+<h1><a class="anchor" id="autotoc_md844"></a>
 21.01.0</h1>
 <ul>
 <li>Chinese translation updates by 刘荣.</li>
 <li><a class="el" href="classA.html">A</a> Russian translation update by OlesyaGerasimenko</li>
 <li>Many small bugfixes including a crash on loading files with images.</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md799"></a>
+<h1><a class="anchor" id="autotoc_md845"></a>
 Changes in older wxMaxima versions you can find here</h1>
 <p><a href="https://github.com/wxMaxima-developers/wxmaxima/blob/Version-21.02.0/NEWS.md">https://github.com/wxMaxima-developers/wxmaxima/blob/Version-21.02.0/NEWS.md</a> </p>
 </div></div><!-- contents -->

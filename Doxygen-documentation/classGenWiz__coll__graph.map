@@ -1,10 +1,9 @@
 <map id="GenWiz" name="GenWiz">
-<area shape="rect" id="node1" title="A generic wizard dialogue." alt="" coords="32,357,104,383"/>
-<area shape="rect" id="node2" title=" " alt="" coords="5,269,88,295"/>
-<area shape="rect" id="node3" href="$classGenWizPanel.html" title="A dockable, embeddable generic wizard." alt="" coords="112,269,219,295"/>
-<area shape="rect" id="node4" title=" " alt="" coords="10,181,86,207"/>
-<area shape="rect" id="node5" href="$classConfiguration.html" title="The configuration storage for the current worksheet." alt="" coords="111,181,220,207"/>
-<area shape="rect" id="node6" href="$classStyle.html" title="Text Style Definition." alt="" coords="138,93,193,119"/>
-<area shape="rect" id="node7" href="$classAFontSize.html" title="A Type&#45;Safe Fixed&#45;Point Font Size." alt="" coords="122,5,209,31"/>
-<area shape="rect" id="node8" href="$classMaximaManual.html" title=" " alt="" coords="244,181,367,207"/>
+<area shape="rect" id="node1" title="A generic wizard dialogue." alt="" coords="32,284,104,309"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,196,88,221"/>
+<area shape="rect" id="node3" href="$classGenWizPanel.html" title="A dockable, embeddable generic wizard." alt="" coords="112,196,219,221"/>
+<area shape="rect" id="node4" title=" " alt="" coords="10,108,86,133"/>
+<area shape="rect" id="node5" href="$classConfiguration.html" title="The configuration storage for the current worksheet." alt="" coords="111,108,220,133"/>
+<area shape="rect" id="node6" href="$structConfiguration_1_1PerformanceStats.html" title=" " alt="" coords="65,5,265,45"/>
+<area shape="rect" id="node7" href="$classMaximaManual.html" title=" " alt="" coords="244,108,367,133"/>
 </map>

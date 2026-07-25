@@ -72,7 +72,6 @@ $(function() {
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
-<a href="#pub-attribs">Data Fields</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a>  </div>
   <div class="headertitle"><div class="title">wxMaximaFrame Class Reference</div></div>
@@ -129,6 +128,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>PopulateRecentPackage
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsXMLInspectorShown</b> ()</td></tr>
 <tr class="memdesc:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the XML inspector shown? <br /></td></tr>
 <tr class="separator:a417d6b9fde48cc771065d3d8b2c06ab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86bf1c3518243543065669acc4e4dbb9"><td class="memItemLeft" align="right" valign="top"><a id="a86bf1c3518243543065669acc4e4dbb9" name="a86bf1c3518243543065669acc4e4dbb9"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>IsPerformanceMonitorShown</b> ()</td></tr>
+<tr class="memdesc:a86bf1c3518243543065669acc4e4dbb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is the performance monitor shown? <br /></td></tr>
+<tr class="separator:a86bf1c3518243543065669acc4e4dbb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5753994295388053891b8a2c4f139bd0"><td class="memItemLeft" align="right" valign="top"><a id="a5753994295388053891b8a2c4f139bd0" name="a5753994295388053891b8a2c4f139bd0"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>ToggleXMLInspector</b> ()</td></tr>
 <tr class="memdesc:a5753994295388053891b8a2c4f139bd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hide or unhide the XML inspector. <br /></td></tr>
@@ -156,12 +159,32 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>AddToHistory</b> (con
 void&#160;</td><td class="memItemRight" valign="bottom"><b>EvaluationQueueLength</b> (int length, int numberOfCommands=-1)</td></tr>
 <tr class="memdesc:a6efbec2e174855c25bbdfba2c8fd18b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inform the user about the length of the evaluation queue. <br /></td></tr>
 <tr class="separator:a6efbec2e174855c25bbdfba2c8fd18b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac9011a5c9856563224d92b3b119b03d9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#ac9011a5c9856563224d92b3b119b03d9">StatusMaximaBusy</a> (StatusBar::MaximaStatus status)</td></tr>
+<tr class="memitem:a91211d6dffcde03034f085f1d64abbef"><td class="memItemLeft" align="right" valign="top"><a id="a91211d6dffcde03034f085f1d64abbef" name="a91211d6dffcde03034f085f1d64abbef"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>AuiManagerUpdate</b> ()</td></tr>
+<tr class="memdesc:a91211d6dffcde03034f085f1d64abbef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the AUI manager and re-asserts the menu bar on GTK to prevent it from disappearing. <br /></td></tr>
+<tr class="separator:a91211d6dffcde03034f085f1d64abbef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9011a5c9856563224d92b3b119b03d9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classwxMaximaFrame.html#ac9011a5c9856563224d92b3b119b03d9">StatusMaximaBusy</a> (<a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">StatusBar::MaximaStatus</a> status)</td></tr>
 <tr class="memdesc:ac9011a5c9856563224d92b3b119b03d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the status according to if maxima is calculating.  <br /></td></tr>
 <tr class="separator:ac9011a5c9856563224d92b3b119b03d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43f3a137d85a91671db5a20ecad4f8cb"><td class="memItemLeft" align="right" valign="top"><a id="a43f3a137d85a91671db5a20ecad4f8cb" name="a43f3a137d85a91671db5a20ecad4f8cb"></a>
+<a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">StatusBar::MaximaStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><b>StatusMaximaBusy</b> () const</td></tr>
+<tr class="memdesc:a43f3a137d85a91671db5a20ecad4f8cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">The status <a class="el" href="classMaxima.html" title="Interface to the Maxima process.">Maxima</a> is currently displayed as being in. <br /></td></tr>
+<tr class="separator:a43f3a137d85a91671db5a20ecad4f8cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae3c4b0254957c4efc475f249af41213c"><td class="memItemLeft" align="right" valign="top"><a id="ae3c4b0254957c4efc475f249af41213c" name="ae3c4b0254957c4efc475f249af41213c"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateStatusMaximaBusy</b> ()</td></tr>
 <tr class="separator:ae3c4b0254957c4efc475f249af41213c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afaaf3d95bfda7ef92fd7384a692202c4"><td class="memItemLeft" align="right" valign="top"><a id="afaaf3d95bfda7ef92fd7384a692202c4" name="afaaf3d95bfda7ef92fd7384a692202c4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>HasPendingStatusText</b> () const</td></tr>
+<tr class="memdesc:afaaf3d95bfda7ef92fd7384a692202c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">True if StatusText() recorded a left-half status text not yet shown. <br /></td></tr>
+<tr class="separator:afaaf3d95bfda7ef92fd7384a692202c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49dd300d941f5cd456fca02182bc5f0f"><td class="memItemLeft" align="right" valign="top"><a id="a49dd300d941f5cd456fca02182bc5f0f" name="a49dd300d941f5cd456fca02182bc5f0f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>ClearPendingStatusText</b> ()</td></tr>
+<tr class="memdesc:a49dd300d941f5cd456fca02182bc5f0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark the pending left-half status text as having been displayed. <br /></td></tr>
+<tr class="separator:a49dd300d941f5cd456fca02182bc5f0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab948184e1ffe51e4db0e4d8aa0bb2120"><td class="memItemLeft" align="right" valign="top"><a id="ab948184e1ffe51e4db0e4d8aa0bb2120" name="ab948184e1ffe51e4db0e4d8aa0bb2120"></a>
+const wxString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>GetLeftStatusText</b> () const</td></tr>
+<tr class="memdesc:ab948184e1ffe51e4db0e4d8aa0bb2120"><td class="mdescLeft">&#160;</td><td class="mdescRight">The pending text for the left half of the status bar. <br /></td></tr>
+<tr class="separator:ab948184e1ffe51e4db0e4d8aa0bb2120"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9dd2e7f7c2cb5162d8f201e0db657c33"><td class="memItemLeft" align="right" valign="top"><a id="a9dd2e7f7c2cb5162d8f201e0db657c33" name="a9dd2e7f7c2cb5162d8f201e0db657c33"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>StatusSaveStart</b> ()</td></tr>
 <tr class="memdesc:a9dd2e7f7c2cb5162d8f201e0db657c33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the status to "Maxima is saving". <br /></td></tr>
@@ -202,15 +225,6 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a26a749ee8a2ebb3ceb830ffddee88e2b"><td class="memItemLeft" align="right" valign="top"><a id="a26a749ee8a2ebb3ceb830ffddee88e2b" name="a26a749ee8a2ebb3ceb830ffddee88e2b"></a>
 static std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>CountWindows</b> ()</td></tr>
 <tr class="separator:a26a749ee8a2ebb3ceb830ffddee88e2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Data Fields</h2></td></tr>
-<tr class="memitem:a57ca46afa9fc58fee77518ce8cda75e8"><td class="memItemLeft" align="right" valign="top"><a id="a57ca46afa9fc58fee77518ce8cda75e8" name="a57ca46afa9fc58fee77518ce8cda75e8"></a>
-StatusBar::MaximaStatus&#160;</td><td class="memItemRight" valign="bottom"><b>m_StatusMaximaBusy</b> = StatusBar::wait_for_start</td></tr>
-<tr class="separator:a57ca46afa9fc58fee77518ce8cda75e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23c394b707e0fa66d31d4a03bc535ae6"><td class="memItemLeft" align="right" valign="top"><a id="a23c394b707e0fa66d31d4a03bc535ae6" name="a23c394b707e0fa66d31d4a03bc535ae6"></a>
-StatusBar::MaximaStatus&#160;</td><td class="memItemRight" valign="bottom"><b>m_StatusMaximaBusy_next</b> = StatusBar::wait_for_start</td></tr>
-<tr class="separator:a23c394b707e0fa66d31d4a03bc535ae6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -282,6 +296,10 @@ std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_bytesFromMax
 long&#160;</td><td class="memItemRight" valign="bottom"><b>m_pid</b> = -1</td></tr>
 <tr class="memdesc:aacbfb0677c03361806ec252d651f4263"><td class="mdescLeft">&#160;</td><td class="mdescRight">The process id of maxima. Is determined by ReadFirstPrompt. <br /></td></tr>
 <tr class="separator:aacbfb0677c03361806ec252d651f4263"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1aed798fae50a996328feb7320aaae6"><td class="memItemLeft" align="right" valign="top"><a id="af1aed798fae50a996328feb7320aaae6" name="af1aed798fae50a996328feb7320aaae6"></a>
+long&#160;</td><td class="memItemRight" valign="bottom"><b>m_maximaPid</b> = -1</td></tr>
+<tr class="memdesc:af1aed798fae50a996328feb7320aaae6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The real process id of maxima (might be a child of m_pid). <br /></td></tr>
+<tr class="separator:af1aed798fae50a996328feb7320aaae6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a58afeb9d6fff57e4ca72b6e4c8afdbb2"><td class="memItemLeft" align="right" valign="top"><a id="a58afeb9d6fff57e4ca72b6e4c8afdbb2" name="a58afeb9d6fff57e4ca72b6e4c8afdbb2"></a>
 wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_tempfileName</b></td></tr>
 <tr class="memdesc:a58afeb9d6fff57e4ca72b6e4c8afdbb2"><td class="mdescLeft">&#160;</td><td class="mdescRight">The last name GetTempAutosavefileName() has returned. <br /></td></tr>
@@ -397,18 +415,6 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_HelpMenu</b> = 
 long&#160;</td><td class="memItemRight" valign="bottom"><b>m_drawDimensions_last</b> = -1</td></tr>
 <tr class="memdesc:a580b275b4d56bb2c1c851404deeea1e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Are we inside a 2d or 3d draw command? <br /></td></tr>
 <tr class="separator:a580b275b4d56bb2c1c851404deeea1e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae970d9ca843d9d9004e5a3dc3d9dde46"><td class="memItemLeft" align="right" valign="top"><a id="ae970d9ca843d9d9004e5a3dc3d9dde46" name="ae970d9ca843d9d9004e5a3dc3d9dde46"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_newStatusText</b></td></tr>
-<tr class="memdesc:ae970d9ca843d9d9004e5a3dc3d9dde46"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do we have new text to output in the Status Bar? <br /></td></tr>
-<tr class="separator:ae970d9ca843d9d9004e5a3dc3d9dde46"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b22628caa0969deedbd790500ba945f"><td class="memItemLeft" align="right" valign="top"><a id="a5b22628caa0969deedbd790500ba945f" name="a5b22628caa0969deedbd790500ba945f"></a>
-wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_rightStatusText</b></td></tr>
-<tr class="memdesc:a5b22628caa0969deedbd790500ba945f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text for the Right half of the Status Bar. <br /></td></tr>
-<tr class="separator:a5b22628caa0969deedbd790500ba945f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3d22c452da8d2de05bb06a66c4c4314f"><td class="memItemLeft" align="right" valign="top"><a id="a3d22c452da8d2de05bb06a66c4c4314f" name="a3d22c452da8d2de05bb06a66c4c4314f"></a>
-wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_leftStatusText</b></td></tr>
-<tr class="memdesc:a3d22c452da8d2de05bb06a66c4c4314f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The text for the Left half of the Status Bar. <br /></td></tr>
-<tr class="separator:a3d22c452da8d2de05bb06a66c4c4314f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad41749ea6ea9116d33925a14b7696ed5"><td class="memItemLeft" align="right" valign="top"><a id="ad41749ea6ea9116d33925a14b7696ed5" name="ad41749ea6ea9116d33925a14b7696ed5"></a>
 <a class="el" href="classDrawSidebar.html">DrawSidebar</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_drawPane</b> = NULL</td></tr>
 <tr class="memdesc:ad41749ea6ea9116d33925a14b7696ed5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The sidebar with the draw commands. <br /></td></tr>
@@ -438,6 +444,10 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>m_commandsLeftInCurren
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_first</b> = true</td></tr>
 <tr class="memdesc:a169f822863394dee3954e5b202bcd372"><td class="mdescLeft">&#160;</td><td class="mdescRight">Do we expect the 1st prompt from maxima to appear? <br /></td></tr>
 <tr class="separator:a169f822863394dee3954e5b202bcd372"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1f3fbb9bc7e6dce8f83486f492254f1"><td class="memItemLeft" align="right" valign="top"><a id="ad1f3fbb9bc7e6dce8f83486f492254f1" name="ad1f3fbb9bc7e6dce8f83486f492254f1"></a>
+wxAuiManager&#160;</td><td class="memItemRight" valign="bottom"><b>m_manager</b></td></tr>
+<tr class="memdesc:ad1f3fbb9bc7e6dce8f83486f492254f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The manager for dynamic screen layouts. <br /></td></tr>
+<tr class="separator:ad1f3fbb9bc7e6dce8f83486f492254f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af2869d450f22a0b5fd340dbbc7b67964"><td class="memItemLeft" align="right" valign="top"><a id="af2869d450f22a0b5fd340dbbc7b67964" name="af2869d450f22a0b5fd340dbbc7b67964"></a>
 <a class="el" href="classWorksheet.html">Worksheet</a> *const&#160;</td><td class="memItemRight" valign="bottom"><b>m_worksheet</b> = NULL</td></tr>
 <tr class="memdesc:af2869d450f22a0b5fd340dbbc7b67964"><td class="mdescLeft">&#160;</td><td class="mdescRight">The worksheet itself. <br /></td></tr>
@@ -450,10 +460,10 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_first</b> = true</t
 <a class="el" href="classXmlInspector.html">XmlInspector</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_xmlInspector</b> = NULL</td></tr>
 <tr class="memdesc:a662bf1bd2689a78873096d294efb93f9"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classA.html">A</a> XmlInspector-like xml monitor. <br /></td></tr>
 <tr class="separator:a662bf1bd2689a78873096d294efb93f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a70150ff5867ddc73af06868b0fd75ff4"><td class="memItemLeft" align="right" valign="top"><a id="a70150ff5867ddc73af06868b0fd75ff4" name="a70150ff5867ddc73af06868b0fd75ff4"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_forceStatusbarUpdate</b> = false</td></tr>
-<tr class="memdesc:a70150ff5867ddc73af06868b0fd75ff4"><td class="mdescLeft">&#160;</td><td class="mdescRight">true=force an update of the status bar at the next call of <a class="el" href="classwxMaximaFrame.html#ac9011a5c9856563224d92b3b119b03d9" title="Set the status according to if maxima is calculating.">StatusMaximaBusy()</a> <br /></td></tr>
-<tr class="separator:a70150ff5867ddc73af06868b0fd75ff4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fd1f431d59d8a3c7ec06815cc6248da"><td class="memItemLeft" align="right" valign="top"><a id="a4fd1f431d59d8a3c7ec06815cc6248da" name="a4fd1f431d59d8a3c7ec06815cc6248da"></a>
+<a class="el" href="classPerformanceSidebar.html">PerformanceSidebar</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_performanceSidebar</b> = NULL</td></tr>
+<tr class="memdesc:a4fd1f431d59d8a3c7ec06815cc6248da"><td class="mdescLeft">&#160;</td><td class="mdescRight">The panel showing performance statistics. <br /></td></tr>
+<tr class="separator:a4fd1f431d59d8a3c7ec06815cc6248da"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5ddd6afb747c28c56bebfb84b7dffbb"><td class="memItemLeft" align="right" valign="top"><a id="af5ddd6afb747c28c56bebfb84b7dffbb" name="af5ddd6afb747c28c56bebfb84b7dffbb"></a>
 <a class="el" href="classRecentDocuments.html">RecentDocuments</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_recentDocuments</b></td></tr>
 <tr class="memdesc:af5ddd6afb747c28c56bebfb84b7dffbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">The panel the log and debug messages will appear on. <br /></td></tr>
@@ -508,7 +518,7 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_roundedMatrixPa
 </div><div class="memdoc">
 
 <p>An instant single-window mode. </p>
-<p><a class="el" href="classA.html">A</a> last resort if <a href="https://trac.wxwidgets.org/ticket/18815">https://trac.wxwidgets.org/ticket/18815</a> hinders one from re-docking windows. </p>
+<p><a class="el" href="classA.html">A</a> last resort if <a href="https://github.com/wxWidgets/wxWidgets/issues/18815">https://github.com/wxWidgets/wxWidgets/issues/18815</a> hinders one from re-docking windows. </p>
 
 </div>
 </div>
@@ -621,7 +631,7 @@ wxMenu *&#160;</td><td class="memItemRight" valign="bottom"><b>m_roundedMatrixPa
         <tr>
           <td class="memname">void wxMaximaFrame::StatusMaximaBusy </td>
           <td>(</td>
-          <td class="paramtype">StatusBar::MaximaStatus&#160;</td>
+          <td class="paramtype"><a class="el" href="classStatusBar.html#af1235c09bed081ebb46dbd8b264f5c96">StatusBar::MaximaStatus</a>&#160;</td>
           <td class="paramname"><em>status</em></td><td>)</td>
           <td></td>
         </tr>

@@ -171,6 +171,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>OnTabChange</b> (wxBo
 void&#160;</td><td class="memItemRight" valign="bottom"><b>OnStyleToEditChanged</b> (wxCommandEvent &amp;event)</td></tr>
 <tr class="memdesc:a2a091d60545ae1407dbde8781ac7306f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called if the user changes the style that is to be edited. <br /></td></tr>
 <tr class="separator:a2a091d60545ae1407dbde8781ac7306f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef870b86b28e98a7b901e3ab2292bbc2"><td class="memItemLeft" align="right" valign="top"><a id="aef870b86b28e98a7b901e3ab2292bbc2" name="aef870b86b28e98a7b901e3ab2292bbc2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>OnAppearanceChanged</b> (wxCommandEvent &amp;event)</td></tr>
+<tr class="memdesc:aef870b86b28e98a7b901e3ab2292bbc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Light / Dark / Follow-system appearance changed: re-point the style editor. <br /></td></tr>
+<tr class="separator:aef870b86b28e98a7b901e3ab2292bbc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac87a1da42c1b7996d250f5959bbef56f"><td class="memItemLeft" align="right" valign="top"><a id="ac87a1da42c1b7996d250f5959bbef56f" name="ac87a1da42c1b7996d250f5959bbef56f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UsesvgChanged</b> (wxCommandEvent &amp;event)</td></tr>
 <tr class="memdesc:ac87a1da42c1b7996d250f5959bbef56f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is called when the path to the maxima binary was changed. <br /></td></tr>
@@ -342,9 +346,9 @@ wxCheckBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_usesvg</b><
 <tr class="memitem:a6d0fa80f5e697667d93ffbcf333c4032"><td class="memItemLeft" align="right" valign="top"><a id="a6d0fa80f5e697667d93ffbcf333c4032" name="a6d0fa80f5e697667d93ffbcf333c4032"></a>
 wxCheckBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_antialiasLines</b></td></tr>
 <tr class="separator:a6d0fa80f5e697667d93ffbcf333c4032"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae0a6b5814cc83006be2a48b8a1c3cac7"><td class="memItemLeft" align="right" valign="top"><a id="ae0a6b5814cc83006be2a48b8a1c3cac7" name="ae0a6b5814cc83006be2a48b8a1c3cac7"></a>
-wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultFramerate</b></td></tr>
-<tr class="separator:ae0a6b5814cc83006be2a48b8a1c3cac7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7a54c8db85f1a1b4d5831b9b5c39ce5"><td class="memItemLeft" align="right" valign="top"><a id="aa7a54c8db85f1a1b4d5831b9b5c39ce5" name="aa7a54c8db85f1a1b4d5831b9b5c39ce5"></a>
+wxSpinCtrlDouble *&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultFramerate</b></td></tr>
+<tr class="separator:aa7a54c8db85f1a1b4d5831b9b5c39ce5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a68554bd76bad5a0887791cdb4dd3ce85"><td class="memItemLeft" align="right" valign="top"><a id="a68554bd76bad5a0887791cdb4dd3ce85" name="a68554bd76bad5a0887791cdb4dd3ce85"></a>
 wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultPlotWidth</b></td></tr>
 <tr class="separator:a68554bd76bad5a0887791cdb4dd3ce85"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -408,6 +412,9 @@ wxChoice *&#160;</td><td class="memItemRight" valign="bottom"><b>m_showLength</b
 <tr class="memitem:a90adc053f17b9006aba3e1c08b75f267"><td class="memItemLeft" align="right" valign="top"><a id="a90adc053f17b9006aba3e1c08b75f267" name="a90adc053f17b9006aba3e1c08b75f267"></a>
 wxChoice *&#160;</td><td class="memItemRight" valign="bottom"><b>m_autosubscript</b></td></tr>
 <tr class="separator:a90adc053f17b9006aba3e1c08b75f267"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a50c31248c2f5fcba163aa9f8551bf8ce"><td class="memItemLeft" align="right" valign="top"><a id="a50c31248c2f5fcba163aa9f8551bf8ce" name="a50c31248c2f5fcba163aa9f8551bf8ce"></a>
+wxRadioBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_layoutStrategy</b></td></tr>
+<tr class="separator:a50c31248c2f5fcba163aa9f8551bf8ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a09843cd34889d53f256f2d348bf30a6c"><td class="memItemLeft" align="right" valign="top"><a id="a09843cd34889d53f256f2d348bf30a6c" name="a09843cd34889d53f256f2d348bf30a6c"></a>
 wxRadioButton *&#160;</td><td class="memItemRight" valign="bottom"><b>m_enterEvaluates</b></td></tr>
 <tr class="separator:a09843cd34889d53f256f2d348bf30a6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -447,9 +454,6 @@ wxChoice *&#160;</td><td class="memItemRight" valign="bottom"><b>m_autoWrap</b><
 <tr class="memitem:a26319f992465ba863ebd3fef19b5afda"><td class="memItemLeft" align="right" valign="top"><a id="a26319f992465ba863ebd3fef19b5afda" name="a26319f992465ba863ebd3fef19b5afda"></a>
 wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_labelWidth</b></td></tr>
 <tr class="separator:a26319f992465ba863ebd3fef19b5afda"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a77a2405d2bcaddc6c89bf42e357676ed"><td class="memItemLeft" align="right" valign="top"><a id="a77a2405d2bcaddc6c89bf42e357676ed" name="a77a2405d2bcaddc6c89bf42e357676ed"></a>
-wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_undoLimit</b></td></tr>
-<tr class="separator:a77a2405d2bcaddc6c89bf42e357676ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a788db95d45d3d8afce7488f073cf4ef4"><td class="memItemLeft" align="right" valign="top"><a id="a788db95d45d3d8afce7488f073cf4ef4" name="a788db95d45d3d8afce7488f073cf4ef4"></a>
 wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_recentItems</b></td></tr>
 <tr class="separator:a788db95d45d3d8afce7488f073cf4ef4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -474,6 +478,10 @@ wxChoice *&#160;</td><td class="memItemRight" valign="bottom"><b>m_showUserDefin
 <tr class="memitem:a12a512aecc977b124ce404018feef18f"><td class="memItemLeft" align="right" valign="top"><a id="a12a512aecc977b124ce404018feef18f" name="a12a512aecc977b124ce404018feef18f"></a>
 wxButton *&#160;</td><td class="memItemRight" valign="bottom"><b>m_getStyleFont</b></td></tr>
 <tr class="separator:a12a512aecc977b124ce404018feef18f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c51b8f2baf3a5fcf581fdd122a1dda0"><td class="memItemLeft" align="right" valign="top"><a id="a7c51b8f2baf3a5fcf581fdd122a1dda0" name="a7c51b8f2baf3a5fcf581fdd122a1dda0"></a>
+wxChoice *&#160;</td><td class="memItemRight" valign="bottom"><b>m_appearanceChoice</b></td></tr>
+<tr class="memdesc:a7c51b8f2baf3a5fcf581fdd122a1dda0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Light / Dark / Follow-system selector (also picks which set the editor edits). <br /></td></tr>
+<tr class="separator:a7c51b8f2baf3a5fcf581fdd122a1dda0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8a76fad2a0e3aa4c2cfbac68a83196c1"><td class="memItemLeft" align="right" valign="top"><a id="a8a76fad2a0e3aa4c2cfbac68a83196c1" name="a8a76fad2a0e3aa4c2cfbac68a83196c1"></a>
 wxListBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_styleFor</b></td></tr>
 <tr class="separator:a8a76fad2a0e3aa4c2cfbac68a83196c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -538,6 +546,9 @@ wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxGnuplotM
 <tr class="memitem:ad7feea285cb6ac292312a40951308cae"><td class="memItemLeft" align="right" valign="top"><a id="ad7feea285cb6ac292312a40951308cae" name="ad7feea285cb6ac292312a40951308cae"></a>
 wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_autosaveMinutes</b></td></tr>
 <tr class="separator:ad7feea285cb6ac292312a40951308cae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3229d8d59981255af8be35890233717e"><td class="memItemLeft" align="right" valign="top"><a id="a3229d8d59981255af8be35890233717e" name="a3229d8d59981255af8be35890233717e"></a>
+wxSpinCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxLayoutTime</b></td></tr>
+<tr class="separator:a3229d8d59981255af8be35890233717e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aadf517d21f3bb4d8c2a379ddd0b67cd3"><td class="memItemLeft" align="right" valign="top"><a id="aadf517d21f3bb4d8c2a379ddd0b67cd3" name="aadf517d21f3bb4d8c2a379ddd0b67cd3"></a>
 wxTextCtrl *&#160;</td><td class="memItemRight" valign="bottom"><b>m_autoMathJaxURL</b></td></tr>
 <tr class="separator:aadf517d21f3bb4d8c2a379ddd0b67cd3"><td class="memSeparator" colspan="2">&#160;</td></tr>

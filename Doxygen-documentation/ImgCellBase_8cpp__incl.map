@@ -1,52 +1,52 @@
 <map id="src/cells/ImgCellBase.cpp" name="src/cells/ImgCellBase.cpp">
-<area shape="rect" id="node1" title="This file defines the class ImgCellBase." alt="" coords="1220,5,1408,31"/>
-<area shape="rect" id="node2" href="$ImgCellBase_8h_source.html" title=" " alt="" coords="1116,79,1232,104"/>
-<area shape="rect" id="node28" href="$StringUtils_8h_source.html" title=" " alt="" coords="141,225,244,251"/>
-<area shape="rect" id="node42" title=" " alt="" coords="2001,152,2099,177"/>
-<area shape="rect" id="node44" href="$CellImpl_8h.html" title="Macros and types used only by cell implementations, not by cell users." alt="" coords="1025,152,1113,177"/>
-<area shape="rect" id="node45" href="$CellPointers_8h_source.html" title=" " alt="" coords="919,79,1031,104"/>
-<area shape="rect" id="node46" title=" " alt="" coords="1307,79,1409,104"/>
-<area shape="rect" id="node47" title=" " alt="" coords="1433,79,1510,104"/>
-<area shape="rect" id="node48" title=" " alt="" coords="1534,79,1649,104"/>
-<area shape="rect" id="node49" title=" " alt="" coords="1673,79,1784,104"/>
-<area shape="rect" id="node50" title=" " alt="" coords="1808,79,1924,104"/>
-<area shape="rect" id="node3" title=" " alt="" coords="1003,299,1081,324"/>
-<area shape="rect" id="node4" href="$Cell_8h.html" title="The definition of the base class of all cells the worksheet consists of." alt="" coords="934,152,993,177"/>
-<area shape="rect" id="node33" title=" " alt="" coords="2694,225,2793,251"/>
-<area shape="rect" id="node34" href="$Image_8h.html" title="This file declares the class Image." alt="" coords="1731,152,1806,177"/>
-<area shape="rect" id="node43" title=" " alt="" coords="1881,152,1977,177"/>
-<area shape="rect" id="node5" href="$precomp_8h_source.html" title=" " alt="" coords="2224,372,2327,397"/>
-<area shape="rect" id="node7" href="$CellPtr_8h.html" title="Implementation of an observing weak Cell pointer." alt="" coords="832,225,908,251"/>
-<area shape="rect" id="node14" title=" " alt="" coords="377,299,469,324"/>
-<area shape="rect" id="node15" href="$CellIterators_8h.html" title="Declares the various iterators useful with the Cell class." alt="" coords="693,225,807,251"/>
-<area shape="rect" id="node16" href="$Configuration_8h_source.html" title=" " alt="" coords="1356,225,1477,251"/>
-<area shape="rect" id="node23" href="$TextStyle_8h.html" title="This file declares everything needed for the text style system used to style all the elements on the ..." alt="" coords="1353,299,1481,324"/>
-<area shape="rect" id="node24" title=" " alt="" coords="390,372,441,397"/>
-<area shape="rect" id="node26" title=" " alt="" coords="1105,299,1168,324"/>
-<area shape="rect" id="node27" title=" " alt="" coords="1193,299,1278,324"/>
-<area shape="rect" id="node31" href="$CachedValue_8h.html" title="Declares &quot;mostly read&#45;only&quot; wrappers around values that are expensive to compute and are thus cached." alt="" coords="440,225,559,251"/>
-<area shape="rect" id="node32" title=" " alt="" coords="583,225,669,251"/>
-<area shape="rect" id="node6" href="$Version_8h_source.html" title=" " alt="" coords="2437,445,2519,471"/>
-<area shape="rect" id="node8" title=" " alt="" coords="493,299,591,324"/>
-<area shape="rect" id="node9" title=" " alt="" coords="590,372,667,397"/>
-<area shape="rect" id="node10" title=" " alt="" coords="824,299,884,324"/>
-<area shape="rect" id="node11" title=" " alt="" coords="908,299,979,324"/>
-<area shape="rect" id="node12" title=" " alt="" coords="1282,372,1349,397"/>
-<area shape="rect" id="node13" title=" " alt="" coords="717,299,799,324"/>
-<area shape="rect" id="node17" title=" " alt="" coords="1815,299,1891,324"/>
-<area shape="rect" id="node18" title=" " alt="" coords="1422,372,1518,397"/>
-<area shape="rect" id="node19" title=" " alt="" coords="1915,299,2017,324"/>
-<area shape="rect" id="node20" title=" " alt="" coords="2042,299,2162,324"/>
-<area shape="rect" id="node21" title=" " alt="" coords="1825,372,1942,397"/>
-<area shape="rect" id="node22" href="$LoggingMessageDialog_8h.html" title="This file declares a message dialog that sends its contents to the log message sink." alt="" coords="1555,299,1791,324"/>
-<area shape="rect" id="node25" title=" " alt="" coords="2338,299,2402,324"/>
-<area shape="rect" id="node29" title=" " alt="" coords="5,299,100,324"/>
-<area shape="rect" id="node30" title=" " alt="" coords="124,299,251,324"/>
-<area shape="rect" id="node35" title=" " alt="" coords="1553,225,1617,251"/>
-<area shape="rect" id="node36" href="$ThreadNumberLimiter_8h.html" title="A mutex that locks if we have too many background threads." alt="" coords="1761,225,1937,251"/>
-<area shape="rect" id="node37" title=" " alt="" coords="1641,225,1736,251"/>
-<area shape="rect" id="node38" title=" " alt="" coords="1961,225,2067,251"/>
-<area shape="rect" id="node39" title=" " alt="" coords="2092,225,2211,251"/>
-<area shape="rect" id="node40" title=" " alt="" coords="2235,225,2377,251"/>
-<area shape="rect" id="node41" title=" " alt="" coords="2401,225,2568,251"/>
+<area shape="rect" id="node1" title="This file defines the class ImgCellBase." alt="" coords="2157,5,2345,31"/>
+<area shape="rect" id="node2" href="$ImgCellBase_8h_source.html" title=" " alt="" coords="1730,79,1846,104"/>
+<area shape="rect" id="node27" href="$StringUtils_8h_source.html" title=" " alt="" coords="2887,225,2990,251"/>
+<area shape="rect" id="node42" title=" " alt="" coords="1825,152,1924,177"/>
+<area shape="rect" id="node44" href="$CellImpl_8h.html" title="Macros and types used only by cell implementations, not by cell users." alt="" coords="1948,152,2036,177"/>
+<area shape="rect" id="node45" href="$CellPointers_8h_source.html" title=" " alt="" coords="2057,79,2169,104"/>
+<area shape="rect" id="node46" title=" " alt="" coords="2244,79,2345,104"/>
+<area shape="rect" id="node47" title=" " alt="" coords="2369,79,2447,104"/>
+<area shape="rect" id="node48" title=" " alt="" coords="2471,79,2585,104"/>
+<area shape="rect" id="node49" title=" " alt="" coords="2610,79,2721,104"/>
+<area shape="rect" id="node50" title=" " alt="" coords="2745,79,2861,104"/>
+<area shape="rect" id="node3" title=" " alt="" coords="2105,299,2183,324"/>
+<area shape="rect" id="node4" href="$Cell_8h.html" title="The definition of the base class of all cells the worksheet consists of." alt="" coords="2111,152,2169,177"/>
+<area shape="rect" id="node32" title=" " alt="" coords="5,225,104,251"/>
+<area shape="rect" id="node33" href="$Image_8h.html" title="This file declares the class Image." alt="" coords="747,152,821,177"/>
+<area shape="rect" id="node43" title=" " alt="" coords="1655,152,1751,177"/>
+<area shape="rect" id="node5" href="$precomp_8h_source.html" title=" " alt="" coords="1518,372,1621,397"/>
+<area shape="rect" id="node7" href="$CellPtr_8h.html" title="Implementation of an observing weak Cell pointer." alt="" coords="2311,225,2387,251"/>
+<area shape="rect" id="node14" title=" " alt="" coords="2734,299,2826,324"/>
+<area shape="rect" id="node15" href="$CellIterators_8h.html" title="Declares the various iterators useful with the Cell class." alt="" coords="2628,225,2743,251"/>
+<area shape="rect" id="node17" href="$Configuration_8h_source.html" title=" " alt="" coords="1371,225,1493,251"/>
+<area shape="rect" id="node22" href="$TextStyle_8h.html" title="This file declares everything needed for the text style system used to style all the elements on the ..." alt="" coords="1817,299,1945,324"/>
+<area shape="rect" id="node23" title=" " alt="" coords="1865,372,1916,397"/>
+<area shape="rect" id="node24" title=" " alt="" coords="1679,299,1742,324"/>
+<area shape="rect" id="node25" title=" " alt="" coords="885,372,971,397"/>
+<area shape="rect" id="node30" href="$CachedValue_8h.html" title="Declares &quot;mostly read&#45;only&quot; wrappers around values that are expensive to compute and are thus cached." alt="" coords="2485,225,2603,251"/>
+<area shape="rect" id="node31" title=" " alt="" coords="2049,225,2135,251"/>
+<area shape="rect" id="node6" title=" " alt="" coords="1515,445,1623,471"/>
+<area shape="rect" id="node8" title=" " alt="" coords="2613,299,2710,324"/>
+<area shape="rect" id="node9" title=" " alt="" coords="2511,299,2588,324"/>
+<area shape="rect" id="node10" title=" " alt="" coords="2021,299,2081,324"/>
+<area shape="rect" id="node11" title=" " alt="" coords="2415,299,2486,324"/>
+<area shape="rect" id="node12" title=" " alt="" coords="1949,372,2016,397"/>
+<area shape="rect" id="node13" title=" " alt="" coords="2308,299,2391,324"/>
+<area shape="rect" id="node16" title=" " alt="" coords="2850,299,2921,324"/>
+<area shape="rect" id="node18" title=" " alt="" coords="1426,299,1502,324"/>
+<area shape="rect" id="node19" title=" " alt="" coords="1685,372,1781,397"/>
+<area shape="rect" id="node20" title=" " alt="" coords="1154,299,1257,324"/>
+<area shape="rect" id="node21" title=" " alt="" coords="1281,299,1401,324"/>
+<area shape="rect" id="node26" title=" " alt="" coords="1012,299,1079,324"/>
+<area shape="rect" id="node28" title=" " alt="" coords="3095,299,3190,324"/>
+<area shape="rect" id="node29" title=" " alt="" coords="2945,299,3071,324"/>
+<area shape="rect" id="node34" title=" " alt="" coords="797,372,861,397"/>
+<area shape="rect" id="node35" href="$BackgroundQueue_8h.html" title="A priority work&#45;queue thread pool for offloading work to background threads." alt="" coords="1517,225,1670,251"/>
+<area shape="rect" id="node36" href="$Compat_8h.html" title="Small C++ standard&#45;library compatibility shims." alt="" coords="792,299,877,324"/>
+<area shape="rect" id="node37" title=" " alt="" coords="230,225,325,251"/>
+<area shape="rect" id="node38" title=" " alt="" coords="349,225,456,251"/>
+<area shape="rect" id="node39" title=" " alt="" coords="481,225,599,251"/>
+<area shape="rect" id="node40" title=" " alt="" coords="623,225,766,251"/>
+<area shape="rect" id="node41" title=" " alt="" coords="790,225,957,251"/>
 </map>
