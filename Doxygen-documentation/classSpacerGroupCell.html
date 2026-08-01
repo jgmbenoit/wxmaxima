@@ -235,6 +235,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>SwitchHide</b> ()</td
 <tr class="memitem:a2c4882635cb9293fc9246a0a5e6213db"><td class="memItemLeft" align="right" valign="top"><a id="a2c4882635cb9293fc9246a0a5e6213db" name="a2c4882635cb9293fc9246a0a5e6213db"></a>
 wxRect&#160;</td><td class="memItemRight" valign="bottom"><b>HideRect</b> () const</td></tr>
 <tr class="separator:a2c4882635cb9293fc9246a0a5e6213db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a264f80f939ef82cf25fd1f3108b086af"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a264f80f939ef82cf25fd1f3108b086af">BracketColumnLeft</a> () const</td></tr>
+<tr class="memdesc:a264f80f939ef82cf25fd1f3108b086af"><td class="mdescLeft">&#160;</td><td class="mdescRight">The left edge of the gutter column the cell bracket is drawn in.  <br /></td></tr>
+<tr class="separator:a264f80f939ef82cf25fd1f3108b086af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73daccf22e07da173886d03bde720be3"><td class="memItemLeft" align="right" valign="top">wxCoord&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a73daccf22e07da173886d03bde720be3">ContentColumnRight</a> () const</td></tr>
+<tr class="memdesc:a73daccf22e07da173886d03bde720be3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The x just past the right edge of the content column. See the definition.  <br /></td></tr>
+<tr class="separator:a73daccf22e07da173886d03bde720be3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a230b8f6179821b56b6fdf5cd9345e8ff"><td class="memItemLeft" align="right" valign="top">wxPoint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a230b8f6179821b56b6fdf5cd9345e8ff">CalculateLabelPosition</a> () const</td></tr>
+<tr class="memdesc:a230b8f6179821b56b6fdf5cd9345e8ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where this group cell's label (the "(%i1)", or a section's number) goes.  <br /></td></tr>
+<tr class="separator:a230b8f6179821b56b6fdf5cd9345e8ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4244a4c9ad09be0feba3a04e04ceb481"><td class="memItemLeft" align="right" valign="top"><a id="a4244a4c9ad09be0feba3a04e04ceb481" name="a4244a4c9ad09be0feba3a04e04ceb481"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>SetInput</b> (std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt; &amp;&amp;input)</td></tr>
 <tr class="separator:a4244a4c9ad09be0feba3a04e04ceb481"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -391,8 +400,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>OutputHeightChanged</
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateYPosition</b> () const</td></tr>
 <tr class="memdesc:aa3ebfa4ae13199d32925e7dc4ec828ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Recalculate the cell's y position using the position and height of the last one. <br /></td></tr>
 <tr class="separator:aa3ebfa4ae13199d32925e7dc4ec828ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a230e7e140746221a4a27e3f7fce90c7e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a230e7e140746221a4a27e3f7fce90c7e">UpdateOutputPositions</a> () const</td></tr>
-<tr class="memdesc:a230e7e140746221a4a27e3f7fce90c7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pass 2 (Arrange): Calculates positions for all cells in the output.  <br /></td></tr>
+<tr class="memitem:a230e7e140746221a4a27e3f7fce90c7e"><td class="memItemLeft" align="right" valign="top"><a id="a230e7e140746221a4a27e3f7fce90c7e" name="a230e7e140746221a4a27e3f7fce90c7e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateOutputPositions</b> () const</td></tr>
 <tr class="separator:a230e7e140746221a4a27e3f7fce90c7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a13ca66f1654f4e7b81328ac65813dd6b"><td class="memItemLeft" align="right" valign="top"><a id="a13ca66f1654f4e7b81328ac65813dd6b" name="a13ca66f1654f4e7b81328ac65813dd6b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateYPositionList</b> () const</td></tr>
@@ -914,6 +923,15 @@ static std::unique_ptr&lt; <a class="el" href="classCell.html">Cell</a> &gt;&#16
 <tr class="memitem:a31e6b7d74121472d8bf8625e37d6d2e4"><td class="memItemLeft" align="right" valign="top"><a id="a31e6b7d74121472d8bf8625e37d6d2e4" name="a31e6b7d74121472d8bf8625e37d6d2e4"></a>
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>ToTeXImage</b> (const <a class="el" href="classCell.html">Cell</a> *tmp, const wxString &amp;imgDir, const wxString &amp;filename, std::size_t *imgCounter)</td></tr>
 <tr class="separator:a31e6b7d74121472d8bf8625e37d6d2e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d3ab6bd5170f698c992ee2e18e648c9"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a8d3ab6bd5170f698c992ee2e18e648c9">ToTeXAnimation</a> (const <a class="el" href="classCell.html">Cell</a> *tmp, const wxString &amp;imgDir, const wxString &amp;filename, std::size_t *imgCounter)</td></tr>
+<tr class="memdesc:a8d3ab6bd5170f698c992ee2e18e648c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Write an animation's frames as images and emit an \animategraphics for it.  <br /></td></tr>
+<tr class="separator:a8d3ab6bd5170f698c992ee2e18e648c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36965391a620a07fa19229d66bf36a5e"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a36965391a620a07fa19229d66bf36a5e">IsOutputLabel</a> (const <a class="el" href="classCell.html">Cell</a> &amp;cell)</td></tr>
+<tr class="memdesc:a36965391a620a07fa19229d66bf36a5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Is this output cell one of the labels that start a line, like "(%o1)"?  <br /></td></tr>
+<tr class="separator:a36965391a620a07fa19229d66bf36a5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d4320ed6389e2ea7c1c653b70e16dfa"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; <a class="el" href="structGroupCell_1_1OutputLineWidths.html">OutputLineWidths</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classGroupCell.html#a6d4320ed6389e2ea7c1c653b70e16dfa">MeasureOutputLines</a> (<a class="el" href="classCell.html">Cell</a> *displayed)</td></tr>
+<tr class="memdesc:a6d4320ed6389e2ea7c1c653b70e16dfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The width of every line of output, so a line can be placed before it is walked.  <br /></td></tr>
+<tr class="separator:a6d4320ed6389e2ea7c1c653b70e16dfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7425b9481ec817268e10b9eadddbc877"><td class="memItemLeft" align="right" valign="top"><a id="a7425b9481ec817268e10b9eadddbc877" name="a7425b9481ec817268e10b9eadddbc877"></a>
 static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>TexEscapeOutputCell</b> (wxString Input)</td></tr>
 <tr class="separator:a7425b9481ec817268e10b9eadddbc877"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1184,6 +1202,34 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_lookalik
 
 </div>
 </div>
+<a id="a264f80f939ef82cf25fd1f3108b086af" name="a264f80f939ef82cf25fd1f3108b086af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a264f80f939ef82cf25fd1f3108b086af">&#9670;&#160;</a></span>BracketColumnLeft()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxCoord GroupCell::BracketColumnLeft </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The left edge of the gutter column the cell bracket is drawn in. </p>
+<p>The bracket marks a cell's extent from the outside of the page: to the left of the content in a left-to-right document, and to the right of it in a right-to-left one. Everything that draws or hit-tests the bracket asks here, so the picture and the mouse cannot drift apart &ndash; which is the failure mode that makes mirrored user interfaces feel broken. </p>
+
+</div>
+</div>
 <a id="a81b738e213a8390ed10aefe8d286ce9d" name="a81b738e213a8390ed10aefe8d286ce9d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a81b738e213a8390ed10aefe8d286ce9d">&#9670;&#160;</a></span>BreakLines_List()</h2>
 
@@ -1313,6 +1359,34 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_lookalik
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a230b8f6179821b56b6fdf5cd9345e8ff" name="a230b8f6179821b56b6fdf5cd9345e8ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a230b8f6179821b56b6fdf5cd9345e8ff">&#9670;&#160;</a></span>CalculateLabelPosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxPoint GroupCell::CalculateLabelPosition </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where this group cell's label (the "(%i1)", or a section's number) goes. </p>
+<p>Beside the text on the outside of the page: left of it in a left-to-right document, right of it in a right-to-left one. The text column starts at the cell's own x in a right-to-left document, since the label no longer precedes it &ndash; see CalculateInputPosition(). </p>
 
 </div>
 </div>
@@ -1614,6 +1688,35 @@ static wxString&#160;</td><td class="memItemRight" valign="bottom"><b>m_lookalik
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a73daccf22e07da173886d03bde720be3" name="a73daccf22e07da173886d03bde720be3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73daccf22e07da173886d03bde720be3">&#9670;&#160;</a></span>ContentColumnRight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxCoord GroupCell::ContentColumnRight </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The x just past the right edge of the content column. See the definition. </p>
+<p>The x just past the right edge of a cell's content column.</p>
+<p>Deliberately the same for every cell, so that the gutter and the label column of a right-to-left document line up into straight columns the way they do on the left in a left-to-right one. <a class="el" href="classConfiguration.html#aab8b2c0eadfec6687bf7f473d182788e" title="Returns the maximum sensible width for a text line [in characters]:">Configuration::GetLineWidth()</a> is the width the text is wrapped into and the label column is what <a class="el" href="classGroupCell.html" title="A cell grouping input (and, if there is one, also the output) cell to a foldable item.">GroupCell</a> puts in front of it, so the two together are the content's width. </p>
 
 </div>
 </div>
@@ -3230,6 +3333,41 @@ The y position used here must be in sync with the one calculated by <a class="el
 
 </div>
 </div>
+<a id="a36965391a620a07fa19229d66bf36a5e" name="a36965391a620a07fa19229d66bf36a5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36965391a620a07fa19229d66bf36a5e">&#9670;&#160;</a></span>IsOutputLabel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool GroupCell::IsOutputLabel </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> &amp;&#160;</td>
+          <td class="paramname"><em>cell</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Is this output cell one of the labels that start a line, like "(%o1)"? </p>
+<p>Pass 2 (Arrange): Calculates positions for all cells in the output.</p>
+<p>This is the central logic for laying out mathematical results. It iterates through the flattened draw list of output cells, handling:</p><ul>
+<li>Line breaks (Soft and Hard).</li>
+<li>Multi-equation spacing and "Big Skips".</li>
+<li>Mathematical indentation (aligning results with the input area).</li>
+<li>Coordinate accumulation (drop and center list). </li>
+</ul>
+
+</div>
+</div>
 <a id="a4c9f48de399a16a801e0e3c53f805b4e" name="a4c9f48de399a16a801e0e3c53f805b4e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4c9f48de399a16a801e0e3c53f805b4e">&#9670;&#160;</a></span>IsShortNum()</h2>
 
@@ -3284,6 +3422,35 @@ The y position used here must be in sync with the one calculated by <a class="el
 
 <p>Mark this group as needing a recalculation. </p>
 <p>The single funnel for making <a class="el" href="classGroupCell.html#a2b1a8fb21cbb4f11e3a4c17726645a44" title="True, if something that affects the cell size has changed.">NeedsRecalculation()</a> true: it sets m_cellsAppended and - on the flag's false-&gt;true transition - notifies the layout engine through <a class="el" href="classConfiguration.html#af4b0a3094f44b6d504d24aa0e26ac2fd" title="Ask the view (if any) to recalculate the layout starting at the given group cell.">Configuration::RequestRecalculate()</a>, so the engine always learns which cells became dirty. Don't set m_cellsAppended directly: that hides the change from the engine (and even suppresses the notification of a later <a class="el" href="classGroupCell.html#a4e11bf61fa61bf441d5790c7db5269f0" title="Mark this group as needing a recalculation.">MarkNeedsRecalculate()</a>, since the flag is then already set). </p>
+
+</div>
+</div>
+<a id="a6d4320ed6389e2ea7c1c653b70e16dfa" name="a6d4320ed6389e2ea7c1c653b70e16dfa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d4320ed6389e2ea7c1c653b70e16dfa">&#9670;&#160;</a></span>MeasureOutputLines()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structGroupCell_1_1OutputLineWidths.html">GroupCell::OutputLineWidths</a> &gt; GroupCell::MeasureOutputLines </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>displayed</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The width of every line of output, so a line can be placed before it is walked. </p>
+<p>Only needed to set output flush right in a right-to-left document, where a line's starting x depends on how wide the whole line turns out to be. </p>
 
 </div>
 </div>
@@ -4242,7 +4409,7 @@ template&lt;typename T , typename Del , typename std::enable_if&lt; std::is_base
 </div><div class="memdoc">
 
 <p>Allows to change the text a <a class="el" href="classTextCell.html" title="A Text cell.">TextCell</a> contains. </p>
-<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000003">Todo:</a></b></dt><dd>Do we ever use this function? </dd></dl>
+<dl class="todo"><dt><b><a class="el" href="todo.html#_todo000004">Todo:</a></b></dt><dd>Do we ever use this function? </dd></dl>
 
 </div>
 </div>
@@ -4502,6 +4669,57 @@ template&lt;typename T , typename Del , typename std::enable_if&lt; std::is_base
 
 </div>
 </div>
+<a id="a8d3ab6bd5170f698c992ee2e18e648c9" name="a8d3ab6bd5170f698c992ee2e18e648c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d3ab6bd5170f698c992ee2e18e648c9">&#9670;&#160;</a></span>ToTeXAnimation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">wxString GroupCell::ToTeXAnimation </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classCell.html">Cell</a> *&#160;</td>
+          <td class="paramname"><em>tmp</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>imgDir</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramname"><em>filename</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t *&#160;</td>
+          <td class="paramname"><em>imgCounter</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">inherited</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write an animation's frames as images and emit an \animategraphics for it. </p>
+<p>Returns an empty string (so the caller can fall back to a placeholder) if the cell isn't an animation, has no frames, or there is nowhere to write the frame images to. </p>
+
+</div>
+</div>
 <a id="ad765c2e236d2700a658a5f9eab5e7c61" name="ad765c2e236d2700a658a5f9eab5e7c61"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad765c2e236d2700a658a5f9eab5e7c61">&#9670;&#160;</a></span>ToXML()</h2>
 
@@ -4644,39 +4862,6 @@ template&lt;typename T , typename Del , typename std::enable_if&lt; std::is_base
 
 <p>Unfold all cells. </p>
 <dl class="section return"><dt>Returns</dt><dd>the last unfolded cell's address if unfolding was successful, else NULL </dd></dl>
-
-</div>
-</div>
-<a id="a230e7e140746221a4a27e3f7fce90c7e" name="a230e7e140746221a4a27e3f7fce90c7e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a230e7e140746221a4a27e3f7fce90c7e">&#9670;&#160;</a></span>UpdateOutputPositions()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void GroupCell::UpdateOutputPositions </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inherited</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Pass 2 (Arrange): Calculates positions for all cells in the output. </p>
-<p>This is the central logic for laying out mathematical results. It iterates through the flattened draw list of output cells, handling:</p><ul>
-<li>Line breaks (Soft and Hard).</li>
-<li>Multi-equation spacing and "Big Skips".</li>
-<li>Mathematical indentation (aligning results with the input area).</li>
-<li>Coordinate accumulation (drop and center list). </li>
-</ul>
 
 </div>
 </div>
@@ -4917,7 +5102,7 @@ template&lt;typename T , typename Del , typename std::enable_if&lt; std::is_base
 </div><div class="memdoc">
 
 <p>Bounding rectangle of this group's output (results) area, in worksheet coordinates. </p>
-<p>Its size is computed by <a class="el" href="classGroupCell.html#adf77e3135bd286af8aa373921c5f882c" title="Recalculate the height of the output part of the cell.">RecalculateOutput()</a> and its position by <a class="el" href="classGroupCell.html#a230e7e140746221a4a27e3f7fce90c7e" title="Pass 2 (Arrange): Calculates positions for all cells in the output.">UpdateOutputPositions()</a>; <a class="el" href="classGroupCell.html#a008c561f906b2a89e90dfc307b857b09" title="Draw this GroupCell.">Draw()</a> uses it to skip drawing output that lies outside the update region, and it is handed out by <a class="el" href="classGroupCell.html#a824ff61ee94c2e70e0742214b62021a0" title="Determine which rectangle is occupied by this GroupCell.">GetOutputRect()</a>. </p>
+<p>Its size is computed by <a class="el" href="classGroupCell.html#adf77e3135bd286af8aa373921c5f882c" title="Recalculate the height of the output part of the cell.">RecalculateOutput()</a> and its position by UpdateOutputPositions(); <a class="el" href="classGroupCell.html#a008c561f906b2a89e90dfc307b857b09" title="Draw this GroupCell.">Draw()</a> uses it to skip drawing output that lies outside the update region, and it is handed out by <a class="el" href="classGroupCell.html#a824ff61ee94c2e70e0742214b62021a0" title="Determine which rectangle is occupied by this GroupCell.">GetOutputRect()</a>. </p>
 
 </div>
 </div>
